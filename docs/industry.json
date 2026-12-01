@@ -41358,5 +41358,195 @@
     "fetched_date": "2026-11-30",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "abstract": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "topic": "llm",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-01",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "abstract": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "topic": "llm",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "People must remain in control of the future",
+    "abstract": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "topic": "llm",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "abstract": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "topic": "llm",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "topic": "llm",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-01",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "topic": "llm",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-01",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "topic": "llm",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "topic": "llm",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "topic": "llm",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Edge AI in wonderland",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "topic": "llm",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "abstract": "",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "topic": "generative-ai",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-01",
+    "feed_name": "DeepMind Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "abstract": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "topic": "generative-ai",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-01",
+    "feed_name": "DeepMind Blog",
+    "source": "industry"
+  },
+  {
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "abstract": "",
+    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+    "topic": "ml-engineering",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "Netflix Tech Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Quoting Josh Dunsterville",
+    "abstract": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+    "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+    "topic": "llm",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-01",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Week Progress",
+    "abstract": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+    "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+    "topic": "llm",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "You Won’t Have Access to the AI Frontier for Much Longer",
+    "abstract": "You really want to read this",
+    "url": "https://www.thealgorithmicbridge.com/p/you-wont-have-access-to-the-ai-frontier",
+    "topic": "llm",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "The Algorithmic Bridge",
+    "source": "industry"
+  },
+  {
+    "title": "Brands Briefing: CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?",
+    "abstract": "CeraVe's first film partnership has generated nearly 3.5 billion earned media impressions and over 7 million organic social views in two weeks. The brand is betting that entertainment-led marketing can recruit new skin-care customers.",
+    "url": "https://www.modernretail.co/marketing/brands-briefing-ceraves-dune-campaign-has-generated-3-5-billion-impressions-but-can-hollywood-sell-moisturizer/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-01",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "TikTok Shop shines during the Black Friday weekend",
+    "abstract": "This year, TikTok Shop brands saw Black Friday gains in beauty, appliances and even resale through live selling, creators and targeted discounts.",
+    "url": "https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-01",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Retailers are counting on BOPIS to save their holiday margins",
+    "abstract": "Consumer behavior — driven in part by retailers' encouragement — is working to retailers' advantage this Cyber Week, as buy-online, pick-up in-store catches on.",
+    "url": "https://www.modernretail.co/operations/retailers-are-counting-on-bopis-to-save-their-holiday-margins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-01",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
