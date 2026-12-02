@@ -41548,5 +41548,135 @@
     "fetched_date": "2026-12-01",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "topic": "llm",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-02",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "abstract": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "topic": "llm",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-02",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "abstract": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "topic": "llm",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-02",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "topic": "llm",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-02",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "topic": "llm",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-02",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "topic": "llm",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-02",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+    "abstract": "",
+    "url": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4",
+    "topic": "ads-tech",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-02",
+    "feed_name": "Pinterest Engineering",
+    "source": "industry"
+  },
+  {
+    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+    "abstract": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv , youtube , datasette , inaturalist",
+    "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "topic": "llm",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-02",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "datasette 1.0a46",
+    "abstract": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
+    "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+    "topic": "llm",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-02",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "ty 1.0",
+    "abstract": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+    "url": "https://simonwillison.net/2026/Dec/1/ty/",
+    "topic": "llm",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-02",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "AT Protocol: The Spaces Public Beta is Now Live",
+    "abstract": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can become members of, which gives them permission to read that data from your PDS. This is more of a platform to build things on than an end-user feature, but it's going to be very interesting to see what people build with it. Tags: bluesky",
+    "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+    "topic": "llm",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-02",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Dick’s Sporting Goods is turning youth sports into a premium ad business",
+    "abstract": "Dick’s is betting that youth sports can fuel its next phase of ad growth through GameChanger — if it can overcome limits on scale.",
+    "url": "https://www.modernretail.co/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-02",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Aerie bets on lower-priced activewear at its new Fifth Avenue flagship",
+    "abstract": "Bras downstairs, $55 leggings and a putting green upstairs. Inside Aerie’s bet on lower-priced activewear at its new Manhattan flagship.",
+    "url": "https://www.modernretail.co/operations/aerie-bets-on-lower-priced-activewear-at-its-new-fifth-avenue-flagship/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-02",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
