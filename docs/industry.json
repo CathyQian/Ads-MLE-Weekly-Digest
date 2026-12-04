@@ -41678,5 +41678,145 @@
     "fetched_date": "2026-12-02",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "How we measure alignment",
+    "abstract": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "topic": "llm",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "abstract": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "topic": "llm",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "abstract": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "topic": "llm",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "topic": "llm",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "topic": "llm",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+    "abstract": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube , datasette",
+    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "topic": "llm",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "datasette-graphql 3.1a0",
+    "abstract": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette , graphql",
+    "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "topic": "llm",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Quoting Matthew Prince",
+    "abstract": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
+    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "topic": "llm",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Datasette Charts: Datasette Advent Day 2",
+    "abstract": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "topic": "llm",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-04",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "datasette 1.0a47",
+    "abstract": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal. This new column ordering is reflected in the URL, but is also be saved to localStorage so that when you return to a table it remembers your preferences. Related rows are displayed using a label. Datasette defaults to using a name or column table, but this release introduces the ability to configure a template like {first_name} {last_name} which brings in label data from more than one column. The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows. Here's a short video showing how the new column sorting interface works: Tags: datasette",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+    "topic": "llm",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-04",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "The AI Encryption Scare: What You Actually Need to Know (Facts and Advice Only)",
+    "abstract": "How serious is it, and what should you do?",
+    "url": "https://www.thealgorithmicbridge.com/p/the-ai-encryption-scare-what-you",
+    "topic": "llm",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "The Algorithmic Bridge",
+    "source": "industry"
+  },
+  {
+    "title": "Walmart’s Shop to Light may hinder discovery, but it has its wins",
+    "abstract": "Big-box retailers are, well, big. To make its aisles a little more navigable, Walmart officially debuted light-up labels in October that illuminate a shopper's desired product on the shelf. As efficient as the feature is, analysts agree it could hamper discovery.",
+    "url": "https://www.modernretail.co/operations/walmarts-shop-to-light-may-hinder-discovery-but-it-has-its-wins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Why founders are sliding into customer inboxes this holiday season",
+    "abstract": "Founders and retail executives are sending customers personal emails to cut through promo clutter, gather feedback and boost loyalty.",
+    "url": "https://www.modernretail.co/marketing/founders-personal-emails-customer-inboxes-holiday-promos/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Bloomingdale’s and Bluemercury lead the way at Macy’s, Inc. as higher-income consumers drive sales growth",
+    "abstract": "In the company's Q3 2026 earnings report, single-digit growth at Bloomingdale's and Bluemercury helped to offset flat sales from Macy's nameplate stores as customers opt for designer bags and high-end skin-care and fragrance.",
+    "url": "https://www.modernretail.co/operations/bloomingdales-and-bluemercury-lead-the-way-at-macys-inc-as-higher-income-consumers-drive-sales-growth/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-04",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
