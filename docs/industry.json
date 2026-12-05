@@ -41818,5 +41818,105 @@
     "fetched_date": "2026-12-04",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "Expanding AI access for California’s public servants",
+    "abstract": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "topic": "llm",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-05",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "abstract": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "topic": "llm",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-05",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "topic": "llm",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-05",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/qwen4",
+    "topic": "llm",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-05",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Quoting Lawrence Lessig",
+    "abstract": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai",
+    "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "topic": "llm",
+    "date": "2026-12-05",
+    "fetched_date": "2026-12-05",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "abstract": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
+    "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "topic": "llm",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-05",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "abstract": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
+    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "topic": "llm",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-05",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "November sponsors-only newsletter",
+    "abstract": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+    "url": "https://simonwillison.net/2026/Dec/4/november/",
+    "topic": "llm",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-05",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Closing the Loop on Agent Skills",
+    "abstract": "Building skills that only your agent can use is the bottom line for productivity. Mature teams realize the real leverage comes from sharing those skills. This post walks through the problem we ran into and how we built Cyclone to close the loop on agent skill discovery, adoption, and improvement. The post Closing the Loop on Agent Skills appeared first on GoDaddy Blog .",
+    "url": "https://www.godaddy.com/resources/news/closing-the-loop-on-agent-skills",
+    "topic": "ml-engineering",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-05",
+    "feed_name": "GoDaddy Engineering",
+    "source": "industry"
+  },
+  {
+    "title": "Modern Retail+ Research: A-Frame Brands, Ritual and other brands prioritize new customer acquisition this holiday season",
+    "abstract": "With the holiday shopping season well underway, brands are most focused on acquiring new customers this year. They’re also eager to turn those seasonal shoppers into repeat buyers.",
+    "url": "https://www.modernretail.co/marketing/modern-retail-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-05",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
