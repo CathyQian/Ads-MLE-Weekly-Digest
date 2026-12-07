@@ -41958,5 +41958,45 @@
     "fetched_date": "2026-12-06",
     "feed_name": "Simon Willison",
     "source": "industry"
+  },
+  {
+    "title": "LLM UI Smells & How to Avoid Them",
+    "abstract": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "topic": "llm",
+    "date": "2026-12-07",
+    "fetched_date": "2026-12-07",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "abstract": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
+    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "topic": "llm",
+    "date": "2026-12-06",
+    "fetched_date": "2026-12-07",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market",
+    "abstract": "In its latest earnings report, Home Depot announced plans to open 40-50 new SRS Distribution branches for pros in the coming year.",
+    "url": "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-07",
+    "fetched_date": "2026-12-07",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "What 2026’s holiday campaigns reveal about the future of creator marketing",
+    "abstract": "How brands are approaching the creator marketing holiday season signals broader changes coming in the creator economy next year.",
+    "url": "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-07",
+    "fetched_date": "2026-12-07",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
