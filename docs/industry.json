@@ -42418,5 +42418,125 @@
     "fetched_date": "2026-12-10",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "Investing in San Francisco",
+    "abstract": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "topic": "llm",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-11",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "topic": "llm",
+    "date": "2026-12-11",
+    "fetched_date": "2026-12-11",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "topic": "llm",
+    "date": "2026-12-11",
+    "fetched_date": "2026-12-11",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "The Open Data Behind Nemotron Models",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "topic": "llm",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-11",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "topic": "llm",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-11",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Easing power grid congestion",
+    "abstract": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "topic": "generative-ai",
+    "date": "2026-12-11",
+    "fetched_date": "2026-12-11",
+    "feed_name": "DeepMind Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Accurate, robust transcription for real-world audio",
+    "abstract": "",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "topic": "generative-ai",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-11",
+    "feed_name": "DeepMind Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "abstract": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. Tags: json , python , security",
+    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "topic": "llm",
+    "date": "2026-12-11",
+    "fetched_date": "2026-12-11",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "abstract": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation . Tags: schema-migrations , sqlite , sqlite-utils",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "topic": "llm",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-11",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "sqlite-utils 4.3",
+    "abstract": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file. Having constructed that file, you can apply those migrations to a database like this: sqlite-utils migrate creatures.db Tags: sqlite-utils , schema-migrations , sqlite",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "topic": "llm",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-11",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "You Have No Idea How Little Time OpenAI Has Left",
+    "abstract": "The strange tragedy of the company that started it all",
+    "url": "https://www.thealgorithmicbridge.com/p/you-have-no-idea-how-little-time",
+    "topic": "llm",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-11",
+    "feed_name": "The Algorithmic Bridge",
+    "source": "industry"
+  },
+  {
+    "title": "Costco’s slowing membership growth puts a damper on earnings",
+    "abstract": "The wholesale retailer’s operating margin dipped to 3.85% in the first quarter ending Nov. 22, down from 3.99% in the prior quarter. Analysts say decelerating membership growth could be contributing to the lower operating margin; Costco posted membership fee income growth of about 6.1% year over year; last quarter, the company posted 7.3% growth year over year.",
+    "url": "https://www.modernretail.co/operations/costcos-slowing-membership-growth-puts-a-damper-on-earnings/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-11",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
