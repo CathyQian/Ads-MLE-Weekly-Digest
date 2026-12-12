@@ -331,8 +331,168 @@
       </select>
       <button class="starred-btn" id="toggle-starred" style="display:none;">&#9733; Starred (0)</button>
     </div>
-    <p class="stats" id="arxiv-stats">23831 papers &bull; last updated 2026-12-11 16:14 UTC</p>
+    <p class="stats" id="arxiv-stats">23838 papers &bull; last updated 2026-12-12 15:20 UTC</p>
     
+  <section class="run-group">
+    <h2 class="run-header">Week of 2026-12-12</h2>
+    
+    <article class="card" data-keyword="graph neural network" data-url="http://arxiv.org/abs/2612.17165" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-10</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">graph neural network <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.17165" target="_blank" rel="noopener">T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification</a>
+      </h2>
+      <p class="authors">Sivaprakash Kumma Mani, Meenakshi M</p>
+      <p class="abstract">The rapid proliferation of fake news on social media platforms presents significant challenges to public trust, political stability, and social cohesion. Recent advancements in fake news detection leverage Heterogeneous Graph Neural Networks (HGNNs) and Transformer-based models to capture multi-modal entity content and complex social interaction topologies. However, existing static heterogeneous architectures assume complete propagation cascades aggregated over extended time windows, rendering them ineffective during the critical early stages of misinformation dissemination before an article goes viral. In this paper, we propose T-HetTransformer, a continuous-time dynamic heterogeneous graph transformer framework designed for early-stage fake news detection. T-HetTransformer integrates a continuous-time functional event stream extractor into an encoder-decoder transformer topology, jointly modeling multi-modal entity semantics, complex network heterogeneity, and continuous-time cascade velocities. By incorporating a temporal-aware attention decay mechanism, our architecture prioritizes urgent, early-stage engagement burstiness while mitigating the noise of stale, long-term historical connections. Comprehensive experiments on three real-world benchmark datasets -- PolitiFact, GossipCop, and PHEME -- demonstrate that T-HetTransformer achieves state-of-the-art performance, outperforming competitive content-based, static heterogeneous graph, and continuous-time dynamic baselines. Crucially, under restricted early detection windows (\(τ\le 3\) hours post-publication), T-HetTransformer maintains superior classification accuracy and Macro-F1 scores, proving its efficacy as a real-time mitigation system.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.17165" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.17165v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="graph neural network" data-url="http://arxiv.org/abs/2612.16987" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-10</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">graph neural network <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.16987" target="_blank" rel="noopener">DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation</a>
+      </h2>
+      <p class="authors">Gongqingjian Jiang, Zhiquan Lai, Menghan Jia, Lizhi Zhang, Liyang Wu, Kaiyuan Tian, Dongsheng Li</p>
+      <p class="abstract">Offloading node feature tables to solid-state drives (SSDs) enables billion-scale out-of-core (OOC) graph neural network (GNN) training on a single server, but sparse per-row SSD reads remain a primary bottleneck. Existing OOC systems use multiple SSDs to increase aggregate read bandwidth. Coalescing adjacent reads via greedy merging can raise utilization without adding SSDs, yet faces two barriers: (i) random feature placement and neighbor sampling leave few contiguous reads per mini-batch, and (ii) larger NVMe reads can lose throughput under unfavorable request sizes or misaligned boundaries.
+  We present DAM, an OOC GNN system that co-optimizes NVMe command formation and feature access shaping using a measured SSD bandwidth profile. First, to avoid suboptimal merges, a device-aware read policy partitions contiguous SSD reads into high-throughput NVMe read commands. Second, to expose profitable multi-row reads, DAM applies this policy to offline feature placement and online window-wise sampling across an accumulator window. Finally, a pipelined execution engine overlaps GPU-SSD and CPU-GPU feature transfers with training. Compared with the strongest baseline, DAM increases SSD read bandwidth by 22.4-152.7%, reduces epoch time by 26.5-73.8%, and preserves model accuracy.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.16987" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.16987v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="graph neural network" data-url="http://arxiv.org/abs/2612.16752" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-10</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">graph neural network <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.16752" target="_blank" rel="noopener">Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials</a>
+      </h2>
+      <p class="authors">Long Nguyen, Cuong Pham, Kelin Xia, Binh Nguyen</p>
+      <p class="abstract">Graph neural networks naturally model pairwise interactions but do not explicitly represent the hierarchy of many-body configurations underlying molecular force fields. Topological deep learning provides higher-order computational domains, but molecular path complex models mainly target invariant prediction, while general equivariant frameworks lack force-field-specific path relations. We introduce EPiC, a force-field-aligned E(3)-equivariant path complex architecture for molecular energy, force, and future position prediction. EPiC lifts a molecular configuration into rank-0 atoms, rank-1 local pairs, rank-2 angle paths, and rank-3 torsion paths, and equips them with typed relations that explicitly encode pairwise, angular, proper-torsion, improper-torsion, selected five-body, and cross-rank interactions. Relation-specific invariant geometry is integrated with path complex message passing, while equivariant coordinate updates preserve translation, rotation, and reflection symmetries. The resulting backbone supports invariant energy prediction with conservative forces and direct equivariant position prediction. We establish the permutation and E(3) symmetry properties of EPiC and characterize the primitive interaction orders induced by its typed path relations. Experiments on MD17, rMD17, chemically diverse force field benchmarks, and molecular future position prediction demonstrate competitive performance, highlighting the benefit of making interaction order, atom roles, and geometric context explicit within a unified higher-order representation.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.16752" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.16752v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="graph neural network" data-url="http://arxiv.org/abs/2612.16705" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-10</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">graph neural network <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.16705" target="_blank" rel="noopener">The Role of Edge Geometry in Graph Neural Networks</a>
+      </h2>
+      <p class="authors">Thien Le, Melanie Weber</p>
+      <p class="abstract">Graph neural networks can exploit edge geometry both to enrich their input features through encodings and to guide message propagation. The former is a model-agnostic data augmentation step; the latter incorporates this structure into the network architecture. We investigate how these mechanisms compare and complement one another. Drawing on the higher-order structures characterized by augmented Forman curvature, we construct edge curvature profiles combining per-edge cycle counts with endpoint degrees to augment graph inputs. We introduce a RicciMP layer to enable theoretical and empirical comparisons of the two mechanisms. On a growing family of connected graphs with fixed degree, we show that weighting edges using triangle counts enables a two-hop filter to reduce within-community noise while preserving the community signal. Any scalar polynomial filter of the unit walk that preserves this signal, however, must leave at least one noise component unchanged. We further characterize the layer through edge-labeled refinement and identify how increasing the cycle cutoff changes expressivity. Empirically, on ZINC, per-edge cycle counts improve GINE and GatedGCN alongside endpoint degrees and random-walk encodings. Cycles also improve GatedGCN on GraphBench Bridges. On two targets from ECHO, a benchmark designed to stress information propagation over many hops, including across structural bottlenecks, static and adaptive RicciMP improve over anti-symmetric deep graph networks (A-DGN) augmented with the same edge curvature profiles at matched maximum propagation reach. On LRGB, a benchmark designed to probe long-range interactions, augmentation effects are mixed, and RicciMP trails the strongest tested baselines without curvature profiles. Together, these results characterize the utility of edge geometry, its role in learned propagation, and the settings in which it improves prediction.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.16705" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.16705v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="graph neural network" data-url="http://arxiv.org/abs/2612.16639" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-10</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">graph neural network <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.16639" target="_blank" rel="noopener">Does Finer Supervision Help? Global, Face-Wise and Multi-Task Graph Learning for CAD-Based Drawability Prediction</a>
+      </h2>
+      <p class="authors">Philipp Stocker, Tobias Lehrer, Fabian Duddeck, Marcus Wagner</p>
+      <p class="abstract">Graph neural network (GNN) surrogates can be trained with a single graph-level target, node-level targets, or both. Whether finer supervision improves graph-level prediction is difficult to isolate, because the two target types usually come from different sources. We study this question for drawability prediction of sheet-metal components from boundary-representation computer-aided design (CAD) models, where repeated finite-element simulations are costly. We use 2,570 parametric geometries from four structurally distinct U-Channel part classes and drawability targets derived from low-fidelity inverse-forming simulations. Because the global target is an exact element-weighted aggregation of the face-wise targets, direct global, face-wise, global-from-face-wise, and joint multi-task supervision can be compared without changing the predicted quantity. We evaluate UV-Net alongside Drawability-GNN, a lightweight, task-adapted architecture combining face-adjacency graph embeddings with global geometric descriptors. In mixed-class cross-validation, Drawability-GNN achieves R2 = 0.871 for direct global regression at the part level and R2 = 0.900 for face-wise regression at the face level, evaluated on their respective prediction domains. Aggregating face-wise predictions does not improve part-level accuracy over direct global regression. The best observed multi-task weighting reduces the mixed-class global validation root mean squared error (RMSE) of Drawability-GNN by approximately 5% relative to direct global single-task training. Leave-one-class-out evaluations reveal limited generalization to unseen CAD part classes. Thus, finer supervision helps part-level prediction only as an auxiliary objective, not as a replacement for direct global regression; face-wise regression remains valuable for CAD-aligned spatial feedback.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.16639" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.16639v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="graph neural network" data-url="http://arxiv.org/abs/2612.16343" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-10</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">graph neural network <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.16343" target="_blank" rel="noopener">GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning</a>
+      </h2>
+      <p class="authors">Rayan Ansari, Diya Ramakrishnan, Sabyasachi Bandyopadhyay, Kamal Eissa, Albert J. Rogers, Todd P. Coleman</p>
+      <p class="abstract">Objective: To introduce and evaluate GraphECG, a physically grounded, electrode-based representation of electrocardiograms (ECGs) for graph neural networks (GNNs). Methods: GraphECG represents electrodes as nodes and ECG lead waveforms as directed edges, reflecting the physical definition of a lead as a potential difference. We trained task-specific GNNs on standard 12-lead ECGs and evaluated diagnostic performance across three clinical cohorts and zero-shot generalization to reduced lead configurations. To assess explainability, we quantified each lead's contribution to myocardial infarction predictions by measuring changes in model output upon removal of its edge. Results: GNNs operating on GraphECG achieved competitive diagnostic performance across all three clinical tasks, with 12-lead AUROCs of 0.928, 0.831, and 0.801, respectively. A reduced-width version was similarly competitive. Without retraining, the GraphECG GNN retained 89-98% of its 12-lead AUROC across tasks on simulated handheld, telemetry, and Holter configurations, including previously unseen reference-electrode pairs. Retention was lowest on the nonstandard smartwatch configuration (80% for myocardial infarction). For infarct localization, removing individual measurement edges yielded attributions that corresponded more closely to clinically expected lead territories than GNNExplainer (63% versus 38% for anteroseptal and 72% versus 27% for inferior infarction). Conclusion: GNNs operating on GraphECG exhibited competitive diagnostic performance and zero-shot generalization to unseen lead configurations. Explanations obtained by removing individual measurement edges corresponded with clinically expected lead territories. Significance: GraphECG provides a common representation in which lead identity is defined by its endpoints, availability by the presence of an edge, and omission by its removal.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.16343" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.16343v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="graph neural network" data-url="http://arxiv.org/abs/2612.15849" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-09</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">graph neural network <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.15849" target="_blank" rel="noopener">ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting</a>
+      </h2>
+      <p class="authors">Douaa Elagrari, Zineb Bouaziz, Seif Eddine Bouziane</p>
+      <p class="abstract">Accurate short-term forecasting of particulate matter (PM2.5) and ground-level ozone (O3) is essential for effective air-quality management, yet PM2.5-O3 dynamics are governed by tightly coupled transport and photochemical processes that most forecasting models leave implicit and unverified. We propose ChemWind-GNN, a physics-guided, chemistry-aware graph neural network (GNN) for joint PM2.5 and O3 forecasting that makes these mechanisms explicit and testable. The framework combines a dynamic wind-directed graph for atmospheric transport, a cross-species attention operator for PM2.5-O3 coupling, and a physics-informed objective enforcing consistency with atmospheric dynamics. Crucially, we introduce a counterfactual intervention framework that perturbs wind transport and cross-species coupling in the trained model to establish, rather than assume, causal reliance on these mechanisms. Across two geographically distinct regions of the KnowAir-V2 dataset, ChemWind-GNN achieves competitive forecasting and event-detection accuracy, with the interventions providing direct, quantitative evidence that this reliance is causal, not merely correlational.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.15849" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.15849v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+  </section>
+
   <section class="run-group">
     <h2 class="run-header">Week of 2026-12-11</h2>
     
@@ -528220,8 +528380,146 @@ or equivalently, up to universal constants, of order \[
       <option value="ml-engineering">ml-engineering</option>
       </select>
     </div>
-    <p class="stats" id="industry-stats">4254 items &bull; last updated 2026-12-11 16:14 UTC</p>
+    <p class="stats" id="industry-stats">4261 items &bull; last updated 2026-12-12 15:20 UTC</p>
     
+  <section class="run-group">
+    <h2 class="run-header">Week of 2026-12-12</h2>
+    
+    <article class="card industry-item" data-keyword="llm" data-url="https://openai.com/index/introducing-gpt-6-3-astra" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-11</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">OpenAI Blog</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">Introducing GPT‑6.3 Astra</a>
+      </h2>
+      <p class="abstract">We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>
+      <div class="card-links">
+        <a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="llm" data-url="https://openai.com/business/customer-stories/mozilla-firefox-security" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-11</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">OpenAI Blog</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a>
+      </h2>
+      <p class="abstract">Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>
+      <div class="card-links">
+        <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="ml-engineering" data-url="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-11</span>
+        <span class="keyword">ml-engineering</span>
+        <span class="feed-badge">Netflix Tech Blog</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4" target="_blank" rel="noopener">Inference in Netflix’s Model Serving: From Classical ML to LLMs</a>
+      </h2>
+      <p class="abstract"></p>
+      <div class="card-links">
+        <a href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="ads-tech" data-url="https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-11</span>
+        <span class="keyword">ads-tech</span>
+        <span class="feed-badge">Pinterest Engineering</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4" target="_blank" rel="noopener">Building an internal data science agent at Pinterest</a>
+      </h2>
+      <p class="abstract"></p>
+      <div class="card-links">
+        <a href="https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="llm" data-url="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-11</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">Simon Willison</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a>
+      </h2>
+      <p class="abstract">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent</p>
+      <div class="card-links">
+        <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="llm" data-url="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-11</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">Simon Willison</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener">GPT-6.3 Astra</a>
+      </h2>
+      <p class="abstract">GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks. The model is also multi-modal beyond just image inputs. From the new model page : In the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls. Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/wav audio data. That persistent reasoning mode lets you run really long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion: reasoning={"experimental": {"persistent": {"deadline": "24h"}}} I ran some pelicans at low, medium, high, xhigh, and max. Here's xhigh and max: I really like the illustration style here ( previous OpenAI models for comparison ). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort. Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is this recreated video of the Sutro Baths in San Francisco, manifested by Sharif Shameem. Via Hacker News Tags: ai , openai , generative-ai , llms , pelican-riding-a-bicycle , llm-release , gpt</p>
+      <div class="card-links">
+        <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="llm" data-url="https://simonwillison.net/2026/Dec/11/datasette-graphql/" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-11</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">Simon Willison</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/" target="_blank" rel="noopener">datasette-graphql 3.2a0</a>
+      </h2>
+      <p class="abstract">Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql</p>
+      <div class="card-links">
+        <a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+  </section>
+
   <section class="run-group">
     <h2 class="run-header">Week of 2026-12-11</h2>
     
@@ -610208,7 +610506,7 @@ or equivalently, up to universal constants, of order \[
       <option value="startup">startup</option>
       </select>
     </div>
-    <p class="stats" id="startup-stats">2224 items &bull; last updated 2026-12-11 16:14 UTC</p>
+    <p class="stats" id="startup-stats">2224 items &bull; last updated 2026-12-12 15:20 UTC</p>
     
   <section class="run-group">
     <h2 class="run-header">Week of 2026-12-09</h2>
@@ -653644,7 +653942,7 @@ or equivalently, up to universal constants, of order \[
         sec.classList.toggle('hidden', !sec.querySelector('.card:not(.hidden)')));
       const label = kw
         ? visible + ' paper' + (visible !== 1 ? 's' : '') + ' in “' + kw + '”'
-        : visible + ' papers • last updated 2026-12-11 16:14 UTC';
+        : visible + ' papers • last updated 2026-12-12 15:20 UTC';
       document.getElementById('arxiv-stats').textContent = label;
     }
 
@@ -653663,7 +653961,7 @@ or equivalently, up to universal constants, of order \[
       });
       document.querySelectorAll('#panel-industry .run-group').forEach(sec =>
         sec.classList.toggle('hidden', !sec.querySelector('.card:not(.hidden)')));
-      document.getElementById('industry-stats').textContent = visible + ' items • last updated 2026-12-11 16:14 UTC';
+      document.getElementById('industry-stats').textContent = visible + ' items • last updated 2026-12-12 15:20 UTC';
     }
 
     // Startup filter
@@ -653681,7 +653979,7 @@ or equivalently, up to universal constants, of order \[
       });
       document.querySelectorAll('#panel-startup .run-group').forEach(sec =>
         sec.classList.toggle('hidden', !sec.querySelector('.card:not(.hidden)')));
-      document.getElementById('startup-stats').textContent = visible + ' items • last updated 2026-12-11 16:14 UTC';
+      document.getElementById('startup-stats').textContent = visible + ' items • last updated 2026-12-12 15:20 UTC';
     }
 
     // Keyword override (arXiv panel only)
