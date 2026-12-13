@@ -331,7 +331,7 @@
       </select>
       <button class="starred-btn" id="toggle-starred" style="display:none;">&#9733; Starred (0)</button>
     </div>
-    <p class="stats" id="arxiv-stats">23838 papers &bull; last updated 2026-12-12 15:20 UTC</p>
+    <p class="stats" id="arxiv-stats">23838 papers &bull; last updated 2026-12-13 14:18 UTC</p>
     
   <section class="run-group">
     <h2 class="run-header">Week of 2026-12-12</h2>
@@ -528380,8 +528380,51 @@ or equivalently, up to universal constants, of order \[
       <option value="ml-engineering">ml-engineering</option>
       </select>
     </div>
-    <p class="stats" id="industry-stats">4261 items &bull; last updated 2026-12-12 15:20 UTC</p>
+    <p class="stats" id="industry-stats">4263 items &bull; last updated 2026-12-13 14:18 UTC</p>
     
+  <section class="run-group">
+    <h2 class="run-header">Week of 2026-12-13</h2>
+    
+    <article class="card industry-item" data-keyword="llm" data-url="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-12</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">Simon Willison</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" target="_blank" rel="noopener">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a>
+      </h2>
+      <p class="abstract">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesky</p>
+      <div class="card-links">
+        <a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="llm" data-url="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-12</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">Simon Willison</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" target="_blank" rel="noopener">datasette-auth-atproto 0.1</a>
+      </h2>
+      <p class="abstract">Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky , datasette , openai</p>
+      <div class="card-links">
+        <a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+  </section>
+
   <section class="run-group">
     <h2 class="run-header">Week of 2026-12-12</h2>
     
@@ -610506,7 +610549,7 @@ or equivalently, up to universal constants, of order \[
       <option value="startup">startup</option>
       </select>
     </div>
-    <p class="stats" id="startup-stats">2224 items &bull; last updated 2026-12-12 15:20 UTC</p>
+    <p class="stats" id="startup-stats">2224 items &bull; last updated 2026-12-13 14:18 UTC</p>
     
   <section class="run-group">
     <h2 class="run-header">Week of 2026-12-09</h2>
@@ -653942,7 +653985,7 @@ or equivalently, up to universal constants, of order \[
         sec.classList.toggle('hidden', !sec.querySelector('.card:not(.hidden)')));
       const label = kw
         ? visible + ' paper' + (visible !== 1 ? 's' : '') + ' in “' + kw + '”'
-        : visible + ' papers • last updated 2026-12-12 15:20 UTC';
+        : visible + ' papers • last updated 2026-12-13 14:18 UTC';
       document.getElementById('arxiv-stats').textContent = label;
     }
 
@@ -653961,7 +654004,7 @@ or equivalently, up to universal constants, of order \[
       });
       document.querySelectorAll('#panel-industry .run-group').forEach(sec =>
         sec.classList.toggle('hidden', !sec.querySelector('.card:not(.hidden)')));
-      document.getElementById('industry-stats').textContent = visible + ' items • last updated 2026-12-12 15:20 UTC';
+      document.getElementById('industry-stats').textContent = visible + ' items • last updated 2026-12-13 14:18 UTC';
     }
 
     // Startup filter
@@ -653979,7 +654022,7 @@ or equivalently, up to universal constants, of order \[
       });
       document.querySelectorAll('#panel-startup .run-group').forEach(sec =>
         sec.classList.toggle('hidden', !sec.querySelector('.card:not(.hidden)')));
-      document.getElementById('startup-stats').textContent = visible + ' items • last updated 2026-12-12 15:20 UTC';
+      document.getElementById('startup-stats').textContent = visible + ' items • last updated 2026-12-13 14:18 UTC';
     }
 
     // Keyword override (arXiv panel only)
