@@ -42698,5 +42698,285 @@
     "fetched_date": "2026-12-14",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "The judgement bubble",
+    "abstract": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "abstract": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "abstract": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "abstract": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "abstract": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Meet Skydive",
+    "abstract": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "url": "https://openai.com/index/meet-skydive",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "abstract": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Is insurance the answer?",
+    "abstract": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "abstract": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "abstract": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "How teams across MIXI build software with Codex",
+    "abstract": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "abstract": "",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "topic": "generative-ai",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "DeepMind Blog",
+    "source": "industry"
+  },
+  {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "abstract": "",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "topic": "generative-ai",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "DeepMind Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Isolating, observing and controlling AI agents",
+    "abstract": "",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "topic": "ml-engineering",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "Netflix Tech Blog",
+    "source": "industry"
+  },
+  {
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "abstract": "",
+    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "topic": "ml-engineering",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "Netflix Tech Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Ask HN: How do I stop getting dumber",
+    "abstract": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example. See also \"The Law of Leaky Abstractions\" by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a... AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example. If you're worried about not learning right now that means you're already in a good position, because you're actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn. (Later in my career I've also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I've been taking tap dancing classes at community college for example, and I suck at that.) Tags: joel-spolsky , brad-fitzpatrick , ai , hacker-news , careers",
+    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "abstract": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube , datasette , sqlite-utils",
+    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Quoting Sarah Drasner",
+    "abstract": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
+    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "sqlite-utils 4.4",
+    "abstract": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+    "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "topic": "llm",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Why Making ChatGPT 1,000x Smarter Won’t Solve OpenAI’s Problems",
+    "abstract": "The diminishing returns of intelligence",
+    "url": "https://www.thealgorithmicbridge.com/p/why-making-chatgpt-1000x-smarter",
+    "topic": "llm",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "The Algorithmic Bridge",
+    "source": "industry"
+  },
+  {
+    "title": "Brands Briefing: This bag brand has a 5X growth plan — and it’s betting on loyalty to get there",
+    "abstract": "British bag brand Stubble and Co is banking on product expansions and word of mouth to quintuple its growth abroad.",
+    "url": "https://www.modernretail.co/operations/brands-briefing-this-bag-brand-has-a-5x-growth-plan-and-its-betting-on-loyalty-to-get-there/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "New York or Nowhere moves into Rockefeller Center, leaning into its popularity with tourists",
+    "abstract": "Since its launch in 2016, New York or Nowhere has grown into a New York institution that founder and CEO Quincy Moore hopes will succeed the iconic \"I Love NY\" advertising campaign as an ambassador for New York culture.",
+    "url": "https://www.modernretail.co/marketing/new-york-or-nowhere-moves-into-rockefeller-center-leaning-into-its-popularity-with-tourists/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "The retail winners and losers of the US housing market crisis",
+    "abstract": "High mortgage rates, among other economic strains, are having a big impact on home sales — and retailers are feeling the effects.",
+    "url": "https://www.modernretail.co/operations/the-winners-and-losers-of-the-us-housing-market-crisis/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-15",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
