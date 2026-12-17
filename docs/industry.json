@@ -43058,5 +43058,85 @@
     "fetched_date": "2026-12-16",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "Hugging Face Memo Series",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "topic": "llm",
+    "date": "2026-12-16",
+    "fetched_date": "2026-12-17",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "topic": "llm",
+    "date": "2026-12-16",
+    "fetched_date": "2026-12-17",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "abstract": "",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "topic": "generative-ai",
+    "date": "2026-12-16",
+    "fetched_date": "2026-12-17",
+    "feed_name": "DeepMind Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "abstract": "",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "topic": "generative-ai",
+    "date": "2026-12-16",
+    "fetched_date": "2026-12-17",
+    "feed_name": "DeepMind Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Datasette Enrichments (Datasette Advent Day 16)",
+    "abstract": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "topic": "llm",
+    "date": "2026-12-16",
+    "fetched_date": "2026-12-17",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "xkcd 3338: Internet Friends",
+    "abstract": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+    "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "topic": "llm",
+    "date": "2026-12-16",
+    "fetched_date": "2026-12-17",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "California Brown Pelican",
+    "abstract": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds . They have a large number of pelican patients right now, and would appreciate your financial support . Tags: wildlife",
+    "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+    "topic": "llm",
+    "date": "2026-12-16",
+    "fetched_date": "2026-12-17",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "How THC brands are pivoting following the federal hemp ban",
+    "abstract": "The federal hemp ban pushes THC brands toward pivots like offering zero-THC kanna and kava as they prepare for dispensary-only sales.",
+    "url": "https://www.modernretail.co/operations/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-17",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
