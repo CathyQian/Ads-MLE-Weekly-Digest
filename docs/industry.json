@@ -43138,5 +43138,165 @@
     "fetched_date": "2026-12-17",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "Global post-election report",
+    "abstract": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "url": "https://openai.com/index/global-post-election-report",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "abstract": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-18",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Quoting Gilad Edelman",
+    "abstract": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained. — Gilad Edelman , The Literary Industry Is Destroying Its Own Credibility Tags: ai-ethics , ai , llms , writing , ai-misuse , generative-ai",
+    "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-18",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "UK mountains in the Grand Canyon",
+    "abstract": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai",
+    "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+    "abstract": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries. The video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table: Tags: youtube , markdown , datasette , alex-garcia",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "datasette-enrichments-re2 0.2a0",
+    "abstract": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite . Tags: regular-expressions , enrichments , pyodide , datasette , datasette-lite",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "re2-pyodide v1.1.20261208",
+    "abstract": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped my own wheel to PyPI under the name re2-pyodide to close that gap. I'm hoping re2 ships one itself soon, so I can retire this one. For the moment though, you can get a package to install my version for Pyodide by adding this to pyproject.toml : dependencies = [ \"google-re2; sys_platform != 'emscripten'\", \"re2-pyodide; sys_platform == 'emscripten'\", ] That syntax is Python packaging environment markers . Tags: regular-expressions , open-source , datasette , webassembly , pyodide , python",
+    "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+    "topic": "llm",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "How developers used GoDaddy Node.js Hosting in 2026",
+    "abstract": "Most apps start the same way: a folder of code on someone’s laptop and a question about where to put it. In 2026, a lot of people answered that question with GoDaddy. Since the public beta of GoDaddy Node.js Hosting opened on March 31, developers have deployed 26,170 new apps to it. Node.js is a […] The post How developers used GoDaddy Node.js Hosting in 2026 appeared first on GoDaddy Blog .",
+    "url": "https://www.godaddy.com/resources/news/how-developers-used-godaddy-node-js-hosting-in-2026",
+    "topic": "ml-engineering",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "GoDaddy Engineering",
+    "source": "industry"
+  },
+  {
+    "title": "How Walmart is testing the premium beauty proposition",
+    "abstract": "FabFitFun is bringing prestige beauty to Walmart’s shelves—and giving the big-box giant a low-risk way to test luxury demand.",
+    "url": "https://www.modernretail.co/marketing/how-walmart-is-testing-the-premium-beauty-proposition/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-18",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
+    "abstract": "Nike is celebrating sales of jerseys and sneakers tied to the recent release of \"Grand Theft Auto VI.\"",
+    "url": "https://www.modernretail.co/operations/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
+    "abstract": "This Unpacked guide, sponsored by Swap, examines the persistent challenge of cart abandonment, the friction points that cause shoppers to leave purchases unfinished and how agentic commerce offers a solution that could maximize conversions. Despite years of innovation in e-commerce, online retailers continue to struggle with a fundamental challenge: converting shoppers’ interest into completed purchases. […]",
+    "url": "https://www.modernretail.co/sponsored/unpacked-the-cart-abandonment-crisis-and-how-agentic-commerce-helps-solve-it/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-17",
+    "fetched_date": "2026-12-18",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
