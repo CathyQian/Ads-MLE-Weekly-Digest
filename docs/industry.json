@@ -43298,5 +43298,165 @@
     "fetched_date": "2026-12-18",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "abstract": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "abstract": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "abstract": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "abstract": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "abstract": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Market beyond your means",
+    "abstract": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "From better models to faster inference with Etched",
+    "abstract": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "abstract": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "datasette-import-from-url 0.1a1",
+    "abstract": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "datasette-open-data-search 0.1a0",
+    "abstract": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "ijson-pyodide 3.6.0.post1",
+    "abstract": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "datasette-unsafe-root-for-all 0.1a0",
+    "abstract": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Quoting Hang Xu",
+    "abstract": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+    "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "llm-openai-via-codex 0.1a1",
+    "abstract": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+    "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Why I Don't Trust AI Predictions, Even Those That Have Turned Out Correct",
+    "abstract": "Is the AI industry always right?",
+    "url": "https://www.thealgorithmicbridge.com/p/why-i-dont-trust-ai-predictions-even",
+    "topic": "llm",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "The Algorithmic Bridge",
+    "source": "industry"
+  },
+  {
+    "title": "Last Write Wins, but Whose? Ingesting Six Million AI Agent Events a Day for Evals",
+    "abstract": "Once a week or so, I open Langfuse (the self-hosted, open source LLM observability platform we run on ClickHouse) and click through a handful of real traces just to see how our AI agents are behaving. At the end of October, something looked off: some tool calls were missing their output and showed a duration […] The post Last Write Wins, but Whose? Ingesting Six Million AI Agent Events a Day for Evals appeared first on GoDaddy Blog .",
+    "url": "https://www.godaddy.com/resources/news/last-write-wins-but-whose-ingesting-six-million-ai-agent-events-a-day-for-evals",
+    "topic": "ml-engineering",
+    "date": "2026-12-18",
+    "fetched_date": "2026-12-19",
+    "feed_name": "GoDaddy Engineering",
+    "source": "industry"
   }
 ]
