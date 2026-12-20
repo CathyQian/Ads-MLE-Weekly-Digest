@@ -43458,5 +43458,35 @@
     "fetched_date": "2026-12-19",
     "feed_name": "GoDaddy Engineering",
     "source": "industry"
+  },
+  {
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "abstract": "",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "topic": "ml-engineering",
+    "date": "2026-12-19",
+    "fetched_date": "2026-12-20",
+    "feed_name": "Netflix Tech Blog",
+    "source": "industry"
+  },
+  {
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "abstract": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "topic": "llm",
+    "date": "2026-12-19",
+    "fetched_date": "2026-12-20",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Quoting Maciej Cegłowski",
+    "abstract": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "topic": "llm",
+    "date": "2026-12-19",
+    "fetched_date": "2026-12-20",
+    "feed_name": "Simon Willison",
+    "source": "industry"
   }
 ]
