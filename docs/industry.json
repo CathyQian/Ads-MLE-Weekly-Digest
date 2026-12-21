@@ -43488,5 +43488,35 @@
     "fetched_date": "2026-12-20",
     "feed_name": "Simon Willison",
     "source": "industry"
+  },
+  {
+    "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "abstract": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
+    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "topic": "llm",
+    "date": "2026-12-20",
+    "fetched_date": "2026-12-21",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
+    "abstract": "On Friday, Von Dutch opened a New York City flagship store, the brand's first store in New York. The company has also started to show up at cultural events like Coachella and Stagecoach. Its revenue growth backs up CEO Jack Cheika's vision: In 2024, annual revenue was around $25 million. Now, it's at over $350 million.",
+    "url": "https://www.modernretail.co/operations/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-21",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Why Cheerios is returning to the Super Bowl after 13 years away",
+    "abstract": "Brands like General Mills' Cheerios are returning to the Super Bowl after a long hiatus — even as scrutiny grows around sports marketing spend.",
+    "url": "https://www.modernretail.co/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-21",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
