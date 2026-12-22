@@ -43518,5 +43518,145 @@
     "fetched_date": "2026-12-21",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "Introducing OpenAI Voyager",
+    "abstract": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "url": "https://openai.com/index/voyager",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "abstract": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "The next generation of game development",
+    "abstract": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "abstract": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "abstract": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "abstract": "",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "HuggingFace Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Building a Real-Time Ads Entity Graph",
+    "abstract": "",
+    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "topic": "ml-engineering",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "Netflix Tech Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Quoting Artificial Analysis",
+    "abstract": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "abstract": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Datasette Files (Datasette Advent Day 21)",
+    "abstract": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Anthropic Just Made a Terrible Mistake",
+    "abstract": "People are unsubscribing en masse",
+    "url": "https://www.thealgorithmicbridge.com/p/anthropic-just-made-a-terrible-mistake",
+    "topic": "llm",
+    "date": "2026-12-21",
+    "fetched_date": "2026-12-22",
+    "feed_name": "The Algorithmic Bridge",
+    "source": "industry"
+  },
+  {
+    "title": "How 2026 became the year of the squishy toy",
+    "abstract": "Squishy toys like NeeDoh cubes and RMS mystery dumplings surged to new heights in 2026. Modern Retail looked at why the trend took off — and what its future could look like.",
+    "url": "https://www.modernretail.co/operations/how-2026-became-the-year-of-the-squishy-toy/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-22",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Brands Briefing: How DTC C-suite turnover in 2026 reflects ‘an increased pressure to deliver’",
+    "abstract": "The needs of direct-to-consumer brands are changing, and their C-suites are changing along with them.",
+    "url": "https://www.modernretail.co/operations/brands-briefing-how-dtc-c-suite-turnover-in-2026-reflects-an-increased-pressure-to-deliver/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-22",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
