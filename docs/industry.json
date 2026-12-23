@@ -43658,5 +43658,125 @@
     "fetched_date": "2026-12-22",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "abstract": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "topic": "llm",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "abstract": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "topic": "llm",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "abstract": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "topic": "llm",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "abstract": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "topic": "generative-ai",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "DeepMind Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "abstract": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
+    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "topic": "llm",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "datasette-export-database 0.3a3",
+    "abstract": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "topic": "llm",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "llm-anthropic 0.32",
+    "abstract": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "topic": "llm",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "asgi-gzip 0.4",
+    "abstract": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+    "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "topic": "llm",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "The PR package problem: How brands are rethinking influencer product sampling",
+    "abstract": "Brands are becoming more thoughtful about their affiliate sampling strategy in an effort to reduce waste and increase posting rates.",
+    "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-23",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Unpacked: What beauty founders need to know before bringing products to market",
+    "abstract": "This Unpacked guide, sponsored by Cosmoprof, explores the increasingly strategic role of the ecosystem behind a beauty brand, and how these relationships help brands innovate, scale and compete internationally. Global beauty and personal care sales are expected to reach $669.8 billion in 2026, growing at a rate of 6.1%, according to Euromonitor International. But despite […]",
+    "url": "https://www.modernretail.co/sponsored/unpacked-what-beauty-founders-need-to-know-before-bringing-products-to-market/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Whatnot launches gift cards as it makes a bigger play for live commerce sales",
+    "abstract": "Whatnot, fresh off a $20 billion valuation, is getting into the gift card game as it looks to grow market share.",
+    "url": "https://www.modernretail.co/technology/whatnot-launches-gift-cards-as-it-makes-a-bigger-play-for-live-commerce-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "How Costco prepared for peak holiday shopping",
+    "abstract": "On Costco's first-quarter earnings call for fiscal 2027, the club retailer said several moves made ahead of the shopping rush set it up for success.",
+    "url": "https://www.modernretail.co/operations/how-costco-prepared-for-peak-holiday-shopping/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-22",
+    "fetched_date": "2026-12-23",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
