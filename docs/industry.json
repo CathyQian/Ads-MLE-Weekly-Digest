@@ -43778,5 +43778,85 @@
     "fetched_date": "2026-12-23",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "Animating worlds",
+    "abstract": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "url": "https://openai.com/index/animating-worlds",
+    "topic": "llm",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-24",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "abstract": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "topic": "llm",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-24",
+    "feed_name": "OpenAI Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "abstract": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent",
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "topic": "llm",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-24",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "Quoting Boris Cherny",
+    "abstract": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "topic": "llm",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-24",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "2026 was the year of analog activities, and retailers capitalized on the trend",
+    "abstract": "Digital fatigue fueled demand for crafts, games, vinyl and cards in 2026. This is how retailers and brands leaned into analog products and activities.",
+    "url": "https://www.modernretail.co/marketing/2026-was-the-year-of-analog-activities-and-retailers-capitalized-on-the-trend/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-24",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Lowe’s breaks into venture capital investing (again)",
+    "abstract": "Lowe’s is joining big-box giants Walmart and Home Depot in deploying its own capital venture program, investing in areas like e-commerce, loyalty, customer experience, Pro tools, supply chain and store operations.",
+    "url": "https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-24",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Brands leverage SMS for targeted holiday flash sales",
+    "abstract": "A number of e-commerce brands used targeted SMS flash sales, personalized promos and exclusive perks to boost holiday conversions and loyalty.",
+    "url": "https://www.modernretail.co/marketing/brands-holiday-revenue-sms-flash-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-24",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Q&A: How returns can shift from a cost center into a revenue opportunity",
+    "abstract": "Sponsored by Swap Shoppers increasingly consider returns and delivery protection part of the purchase experience, rather than services that come into play after an order arrives. Eighty-two percent of consumers said free returns are a major consideration when making a purchase, according to the 2025 Retail Returns Landscape report. At the same time, retailers face […]",
+    "url": "https://www.modernretail.co/sponsored/qa-how-returns-can-shift-from-a-cost-center-into-a-revenue-opportunity/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-24",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]

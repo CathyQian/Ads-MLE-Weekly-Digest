@@ -331,8 +331,1180 @@
       </select>
       <button class="starred-btn" id="toggle-starred" style="display:none;">&#9733; Starred (0)</button>
     </div>
-    <p class="stats" id="arxiv-stats">25142 papers &bull; last updated 2026-12-23 06:54 UTC</p>
+    <p class="stats" id="arxiv-stats">25195 papers &bull; last updated 2026-12-24 07:10 UTC</p>
     
+  <section class="run-group">
+    <h2 class="run-header">Week of 2026-12-24</h2>
+    
+    <article class="card industry-paper" data-keyword="agentic AI" data-url="http://arxiv.org/abs/2612.38219" data-type="research" data-industry="1" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">agentic AI <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        <span class="company-badge">Alibaba</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38219" target="_blank" rel="noopener">Agentic Sandboxes in the Wild: Workloads, Resource Use, and Failures</a>
+      </h2>
+      <p class="authors">Wei Gao, Dong Chen, Lunxi Cao, Yuheng Zhao, Shuaibing Zhao, Zhongwen Li, Wanhe An, Fangwen Dai, Zhehong Wu, Jiachen Zhang, Jiaqi Wu, Junbo Zhang, Kezhong Yan, Yulin Zhu, Nan Ya, Jing Li, Wanxi Deng, Wei Wang</p>
+      <p class="abstract">Agentic AI turns sandboxed execution into a cluster service: tasks need isolated environments that preserve state across turns, start quickly under large-scale fan-out, and safely execute model-generated actions. We present ROCK, a production sandbox platform that has served agentic workloads at Alibaba for over a year across tens of clusters. Its design preserves execution context across actions and allows resources to be configured independently of OCI images. Traffic separation, backend rate limiting, and selective warming support sandbox creation under large fan-out. Runtime isolation, resource limits, configurable action constraints, and health monitoring provide layered failure containment and recovery.
+  We analyze three months of cluster traces and one month of gateway logs from three production clusters, covering millions of sandboxes and billions of requests, with controlled experiments and production incidents. Four findings emerge: sandbox demand is highly skewed across experiments and bursty over time; sandboxes retain sparsely used CPU and memory while preserving execution state; creation-path optimization must account for synchronized fan-out, while image diversity and GPU/GUI characteristics warrant dedicated treatment; and production incidents motivate ROCK's layered failure containment and recovery mechanisms. These findings reveal opportunities for resource autoscaling, decoupling execution state from allocated resources, and selective image caching and sandbox prewarming.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38219" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38219v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="multi-armed bandit" data-url="http://arxiv.org/abs/2612.38609" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">multi-armed bandit <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38609" target="_blank" rel="noopener">PRISM: Dynamic Pricing System for Vector Retrieval Services</a>
+      </h2>
+      <p class="authors">Xueya Zhang, Guoxin Kang, Lei Wang, Wanling Gao, Zhouning Tan, Jianfeng Zhan</p>
+      <p class="abstract">Dynamic pricing can improve the reward of vector retrieval services by balancing retrieval quality, computational cost, and buyer demand. This presents two main challenges: (1) selecting an appropriate retrieval configuration for each query with low online overhead, and (2) accurately and interpretably learning marketplace demand, including buyers' willingness to pay and their sensitivity to retrieval quality and latency. However, existing state-of-the-art methods fall into two extremes. Static methods avoid online exploration but cannot adapt to constantly changing marketplace demand. Online methods adopt black-box multi-armed bandits to explore retrieval configurations and prices, resulting in cold-start inefficiency and poor interpretability. To address these challenges, we propose PRISM, a dynamic pricing system that separates offline-profileable system information from unobservable marketplace demand learned online and integrates both to jointly optimize retrieval configurations and prices for each query. PRISM profiles retrieval configurations offline, enabling low-cost evaluation of candidate configurations for each query while executing only the final selected one. To learn marketplace demand, PRISM uses a two-dimensional probit model to estimate buyers' willingness to pay from acceptance feedback. It further uses a three-dimensional residual logit model to estimate market sensitivity to retrieval quality and latency from post-retrieval satisfaction feedback. By considering both buyer acceptance and satisfaction, PRISM estimates the expected reward of each retrieval configuration-price plan and selects the best one. Extensive experiments show that PRISM consistently outperforms baselines, improving average reward by 32.45%-94.56%, reducing cumulative regret by 72.69%-83.16%, and decreasing end-to-end pricing latency by 26.53%-42.42% compared with the state-of-the-art VTHB.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38609" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38609v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="pairwise ranking" data-url="http://arxiv.org/abs/2612.39507" data-type="review" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">pairwise ranking <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-review">review</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39507" target="_blank" rel="noopener">The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains</a>
+      </h2>
+      <p class="authors">Fidian Team, Ahmad Beirami, Mert Cemri, Hubert Chen, I-Ju Lin, Ali Parandeh, Reza Pourabolghasem, Mike Watts</p>
+      <p class="abstract">Frontier agent leaderboards and optimization pipelines assume that official benchmark verifiers accurately measure task success. We test this assumption across 20 frontier agent benchmarks and 17 frontier models over ~50,000 rollouts, introducing a reference Oracle (agentic verification with human-in-the-loop expert review, ~94% accuracy) to audit official grades. Official grading rejects 31% of valid solutions (69% Recall) while 20% of accepted solutions are invalid (80% Precision), and only 5 of 20 benchmarks meet our thresholds for Precision (80%), Recall (80%), and pairwise rank fidelity (0.50). Our central finding is that ranking and optimization fail under different verifier errors. In static evaluation, leaderboard order depends not on average error rates, but on how each model's Recall-to-Precision ratio varies across models: high-Precision benchmarks can still reverse rankings, while noisy ones can preserve order. Across the 20 benchmarks, these model-correlated errors produce 39 statistically significant pairwise reversals (25 on Harvey LAB alone, inverting its leaderboard), mask 37 of 43 significant model differences on SWE-bench Pro to create false saturation, and remove the two highest-accuracy models from the reported cost-performance Pareto frontier. In optimization, by contrast, false positives distort test-time scaling: under Best-of-n selection on DeepSWE 1.1, scaling from 1 to 32 attempts raises DeepSeek V4.1 Flash's official pass rate from 68% to 97% while true Oracle accuracy rises only from 12% to 15%, creating a Goodhart mirage. Finally, targeted manual test patching on Terminal-Bench 4.1 and DeepSWE 1.1 reduces net errors on fresh rollouts, but still leaves half to two-thirds of official grading errors unresolved and introduces new regressions, showing static test repair alone cannot close the verification gap.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39507" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39507v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="candidate generation" data-url="http://arxiv.org/abs/2612.39054" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">candidate generation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39054" target="_blank" rel="noopener">SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting</a>
+      </h2>
+      <p class="authors">Artyom Stitsyuk, Jaesik Choi</p>
+      <p class="abstract">Patch-based tokenization has become a standard design choice for time series forecasting. Most existing methods treat patching as a fixed tokenization step, generating local windows and passing all resulting patches to the forecasting model regardless of their predictive utility. We instead formulate patching as a two-stage process: candidate generation followed by candidate selection. Building on this view, we propose the Sufficient Patch Selector (SPS), a plug-in module for information-preserving patch selection. SPS constructs spectrally guided multi-scale candidate intervals from dominant temporal periods, then learns to retain a compact subset that preserves the predictive distribution induced by the full lookback sequence. To train SPS, we introduce an approximate posterior-preservation objective that matches the selected-patch predictive distribution to a full lookback reference, encouraging retained patches to be sufficient for prediction. We further propose Information Preservation Sufficiency (IPS), a metric that quantifies how well a patching strategy preserves full lookback predictive information. Across standard multivariate forecasting benchmarks and multiple patch-based backbones, SPS improves information preservation and achieves strong forecasting accuracy while retaining fewer patches than existing patching baselines.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39054" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39054v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="candidate generation" data-url="http://arxiv.org/abs/2612.38698" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">candidate generation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38698" target="_blank" rel="noopener">Revision-Adaptive Patent Classification: Assigning Newly Introduced IPC Symbols without Task-Specific Retraining</a>
+      </h2>
+      <p class="authors">I-Lin Ho, Tsai-Kuo Tu, Yu-Hua Chiang, Chih-Hsien Chou</p>
+      <p class="abstract">Revision of the International Patent Classification (IPC) introduces symbols that fixed-label classifiers cannot directly emit and that memory-based large language models (LLMs) may not reliably identify. We evaluate revision-adaptive classification without task-specific retraining or target-labelled demonstrations. The approach combines two independent memory-based main-group proposals with navigation of the current IPC hierarchy, expands eligible descendants of selected main groups, and assesses cumulative technical scope through core selection and dual-LLM verification. In a paired evaluation of 320 patents (258 positives and 62 source-scope controls), exact query-symbol recovery for subdivision revisions increased from 1.78% (4/225) to 41.33% (93/225), a difference of 39.56 percentage points (95% cluster-bootstrap confidence interval, 31.75-47.58). Cross-group recovery increased from 0% to 60.61%. The expanded candidate space covered 239/258 positive query symbols (92.64%) while averaging 675 of 79,350 eligible entries (99.15% reduction). Hierarchical navigation uniquely covered 29 positive cases, 21 of which yielded final hits. Of 145 final misses, 121 (83.45%) were lost between candidate expansion and consolidated core selection. Control reference disagreement increased from 4.84% to 51.61%, and inference costs rose. All final scheme-adaptive outputs were eligible current-scheme entries and belonged to their original candidate sets; semantic correctness of additional assignments remains unverified. These results support revision-aware candidate generation for patent classification assistance while identifying selective core assignment and independent expert validation as priorities.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38698" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38698v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="dense retrieval" data-url="http://arxiv.org/abs/2612.38552" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">dense retrieval <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38552" target="_blank" rel="noopener">When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search</a>
+      </h2>
+      <p class="authors">Takumi Yamaguchi, Kazuki Takasan, Daisuke Hashimoto</p>
+      <p class="abstract">Advances in large language models (LLMs) and retrieval-augmented generation (RAG) have made grounded question answering widely practical. In enterprise settings, a natural application is supporting decision-making over meeting archives. Such archives face two distinct retrieval needs: gathering broad evidence across meetings, and finding historical precedents from a current situation and task alone. Unstructured summaries blend context, actions, and outcomes into one vector, whereas open entity-relation graphs add extraction and LLM cost without fixed type boundaries. We study a Schema-Fixed, Content-Open neuro-symbolic episodic memory that structures episodes into utterance-grounded Situation ($S$), Task ($T$), Action ($A$), and Result ($R$) types, forming the STAR schema, and extracts STAR-typed concept tags separately from $S$ and $T$ at write time. Across two within-series dense-retrieval benchmarks on 55 International Computer Science Institute (ICSI) meetings totaling 1,145 episodes, structuring reveals a task- and budget-dependent trade-off. For broad evidence gathering, unstructured summaries achieved the highest criterion recall under dense retrieval at the largest retrieval budget we tested, whereas BM25 and hybrid search showed no such advantage. In an exploratory precedent-retrieval study, combining episode text with concept tags from STAR's $S$ and $T$ fields achieved the highest Recall@1 in our main comparison. STAR $S,T$ tags also substantially beat untyped summary tags, and swapping $S,T$ alignments reduced Recall@1. These results suggest typed schemas best serve queries targeting specific episode parts, while unstructured text remains a strong default for broad dense evidence gathering. Finally, we share an enterprise use case and preliminary expert evaluation on real organizational decision-support data.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38552" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38552v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="approximate nearest neighbor" data-url="http://arxiv.org/abs/2612.38366" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">approximate nearest neighbor <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38366" target="_blank" rel="noopener">PUCS MinHash: Product-Union Consistent Sampling for Product Jaccard Similarity Estimation</a>
+      </h2>
+      <p class="authors">Raja Sunkara, Alima Subedi, Sankalpa Pokharel, Sai Yashwanth Rohith Sathinapalli, Oluwadamilola Durowoju, Satish Puri</p>
+      <p class="abstract">Jaccard similarity underpins large-scale similarity search, and MinHash is its canonical locality-sensitive hashing (LSH) family. For real-valued vectors, existing MinHash methods target the weighted Jaccard similarity ($J_{wt}$), which uses element-wise minimum and maximum. We study a different measure, the Product Jaccard index ($J_{prod}$), which replaces the minimum with a product and the maximum with a probabilistic sum. $J_{prod}$ arises wherever fractional values behave as independent occurrence probabilities: it is the ratio of the expected intersection to the expected union of independently sampled realizations, the expected overlap of rasterized shapes placed at random within grid cells, and the coefficient underlying the soft Jaccard objective used in image segmentation. Yet no MinHash scheme estimates $J_{prod}$: standard weighted MinHash converges to $J_{wt}$, not $J_{prod}$. We introduce Product-Union Consistent Sampling (PUCS), the first MinHash-style sketch for $J_{prod}$. PUCS models each vector element as an independent Poisson race whose arrivals are thinned by the element's magnitude, so that two objects collide exactly when their earliest retained arrival coincides. We prove that PUCS satisfies the exact collision identity $\Pr[h(A)=h(B)] = J_{prod}(A,B)$ for all distinct $A, B \in [0,1]^d$, while identical inputs always collide. PUCS recovers classical MinHash on binary inputs, and we show that $1 - J_{prod}$ satisfies the triangle inequality. Across geospatial polygon vectors and cheminformatics fingerprints, PUCS yields low-error estimates of $J_{prod}$. For geospatial vectors, it attains a target accuracy at shorter signature lengths than existing weighted MinHash baselines. Integrated into a filter-and-refine LSH system, PUCS enables accurate, scalable approximate nearest-neighbor search, with higher recall than FAISS-LSH on shape-similarity queries.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38366" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38366v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="budget allocation" data-url="http://arxiv.org/abs/2612.38547" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">budget allocation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38547" target="_blank" rel="noopener">Optimal Spend Perturbation for Campaign Budget Allocation</a>
+      </h2>
+      <p class="authors">Eunseok Yang, Gibeom Kwon, Kyung-Min Kim</p>
+      <p class="abstract">An advertising budget allocator must learn how each campaign's value responds to spend as these responses drift over time. This learning requires exploration, which improves estimates of marginal returns but reduces short-term value. Existing bandit allocators set how much to explore through confidence widths or posterior spreads, which are not tied to what exploration costs or gains. We propose Optimal Spend Perturbation (OSP), which perturbs spend by zero-sum random amounts whose variances balance the immediate cost of exploration against the estimation error it reduces. Under a local loss approximation, we characterize these variances for a shared budget and show that Thompson sampling can overexplore when its prior is informative. In simulations with drifting click-response curves, OSP explores close to the amount prescribed by this analysis and consistently achieves lower regret than Thompson sampling, upper confidence bounds, and controlled variance pricing.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38547" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38547v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="budget allocation" data-url="http://arxiv.org/abs/2612.38490" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">budget allocation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38490" target="_blank" rel="noopener">Heart Skips a Beat: Unified Cost-Adaptive Profiling</a>
+      </h2>
+      <p class="authors">Yuheng Chen, Chun-Yaung Lu, Yinzhi Wang</p>
+      <p class="abstract">As HPC applications scale, function-level profiling must reveal useful performance behavior without substantially changing the execution it measures. Instrumentation cost varies with function activity and invocation frequency, and many individually affordable targets can collectively exceed a profiling budget. Fixed monitoring intervals can delay intervention when that cost rises quickly. These challenges are particularly relevant to instrumentation-based profiling of large-scale HPC applications, where controlling runtime perturbation is essential. We extend PEAK from independent per-target adaptation to a unified runtime control loop that combines an aggregate profiling budget, rate-aware target prioritization, and adaptive heartbeat pacing. The budget coordinates detachment and reattachment across active functions. Rate-aware prioritization ranks targets by changes in their estimated profiling pressure, while adaptive pacing adjusts the frequency of control decisions based on budget deviation and pressure growth. Together, these mechanisms adapt which functions are measured and when those decisions are reconsidered as application behavior changes. On the MILC lattice-QCD application at 2048 Frontera nodes, PEAK directly profiles the executable with 5.8% measured wall-clock overhead, versus 21.3% for TAU's source-recompiled instrumentation. Both profilers identify the same major computational hotspots and capture an increasing share of collective communication at scale. Controlled workloads characterize cross-target budget allocation and adaptive heartbeat behavior under changing profiling pressure and quiet execution. These results demonstrate that coordinated runtime control can retain useful fine-grained performance information while limiting profiling cost at the evaluated scales.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38490" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38490v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="probability calibration" data-url="http://arxiv.org/abs/2612.39510" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">probability calibration <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39510" target="_blank" rel="noopener">S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor</a>
+      </h2>
+      <p class="authors">Yifei Xu, Rakshanda Agarwal, Leonardo de Oliveira Nunes, Emre Kıcıman, Ranveer Chandra, Tusher Chakraborty</p>
+      <p class="abstract">Verifiers are essential for scaling autonomous agents through reinforcement learning, test-time scaling, data synthesis, and evaluation, yet manually authoring them across open-ended environments does not scale. Generating verifiers without ground truth poses two coupled challenges: grounding proposed verifiers for soundness and expanding coverage to catch hidden failure modes. We formulate verifier grounding as a compute-investment problem and show theoretically that probability calibration and resolution, rather than standalone decision accuracy, govern expected investment return. This motivates deploying a single-pass System 1 (S1) decision model not as a substitute for a System 2 (S2) reasoning model, but as a calibrated compute investor governing S2 grounding. We instantiate this paradigm in S1bylSense, where S1 invests S2 sandbox exploration and verifier revision in uncertain proposals while withholding compute on already sound verifiers. Coupled with iterative adversarial probing to expose new failure modes, S1bylSense performs recursive verifier improvement to build reusable grounded verifier suites without oracle trajectories. Across all six enterprise domains of AutomationBench, S1bylSense outperforms ground-truth-free baselines in discriminativeness and guidance quality and delivers top-tier judgment accuracy on a favorable quality-cost Pareto frontier, with ablations demonstrating the distinct contributions of S1 compute investment and adversarial probing.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39510" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39510v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="expected calibration error" data-url="http://arxiv.org/abs/2612.39584" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">expected calibration error <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39584" target="_blank" rel="noopener">When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification</a>
+      </h2>
+      <p class="authors">Anastasia Agafina, Dmitry Ryabtsev, Hadi Saleh, Kamilla Gazizullina</p>
+      <p class="abstract">Segmentation-then-classification is a common medical-imaging pipeline, justified in dermoscopy by a documented failure mode: classifiers latch onto background skin, rulers and ink marks instead of the lesion. A predicted mask should suppress those cues, yet the evidence is thin: few mechanisms, single runs, in-distribution data only. We compare twelve ResNet50 configurations: an image-only baseline, nine mask-conditioning mechanisms, and two pre-specified controls (a mask-free attention module, and a variant using the mask only inside augmentation), under two training-corpus configurations, three seeds, one internal and two external test sets, with paired lesion-level bootstrap CIs. Four results follow. First, on a homogeneous corpus, mask conditioning yields no reliable in-distribution gain, and mechanisms that erase image content cost up to 9.0 out-of-distribution AUROC. Second, the mask-free control outperforms the image-only baseline externally with single-source training data (+2.77, 95% CI [+0.99, +4.70]) and underperforms it with externally balanced data (-5.01, [-7.90, -2.42]): the sign of an architectural effect is set by a data-collection decision. Third, that balancing practice, a standard remedy for class imbalance, is invisible internally (-1.08, [-2.52, +0.30]) but costs 17.7 AUROC points externally and raises expected calibration error from 5.8 to 71.8, so any validation-chosen threshold is unusable. Fourth, the best out-of-distribution configurations are not the ones validation selects, and the mechanism it selects is significantly worse than a plain baseline externally; under honest selection, no mask-conditioning gain remains. We report all comparisons performed, distinguish pre-specified contrasts from post-hoc observations, and release the per-image predictions.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39584" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39584v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="in-context learning" data-url="http://arxiv.org/abs/2612.39268" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">in-context learning <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39268" target="_blank" rel="noopener">Evolvable Out-Of-Distribution Detection</a>
+      </h2>
+      <p class="authors">Haiyun Yao, Tingting Yu, Rui Chen, Hang Zhang, Tao Luo, Changqing Zhang, Zongbo Han</p>
+      <p class="abstract">Out-of-distribution (OOD) detection is crucial for the reliable deployment of machine learning models. Traditional methods typically rely on fixed knowledge acquired during training, which limits their ability to generalize across diverse and unpredictable OOD scenarios encountered in real-world deployment. To address this limitation, we propose a novel framework that enables OOD detectors to continuously evolve and learn from test environments after deployment. Our approach represents OOD knowledge through textual descriptions and leverages large language models (LLMs) to dynamically optimize these descriptions during testing. We introduce a semantic-induced optimization algorithm that combines cosine similarity scores with OOD descriptions to prompt LLMs to generate refined descriptions through in-context learning. This effectively optimizes the OOD description set while maintaining interpretability and mitigating the risk of catastrophic forgetting. Extensive experiments demonstrate that our framework achieves competitive performance across multiple large-scale benchmarks.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39268" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39268v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="in-context learning" data-url="http://arxiv.org/abs/2612.38906" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">in-context learning <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38906" target="_blank" rel="noopener">LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages</a>
+      </h2>
+      <p class="authors">Tapio Nojonen, Maria Barrett, Jonathan Burdge, Federica Gamba, Filip Ginter, Marko Hlavatý, Jenna Kanerva, Věra Kloudová, Veronika Laippala, Anna Lokrantz, Lucie Poláková, Sampo Pyysalo, Georgios Stampoulidis, Daniel Zautner</p>
+      <p class="abstract">We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context. It uses professional post-edits of machine-translated EU legal summaries in 23 European languages. We create a linguistically motivated definition of fluency and manually identify fluency-only post-edits in eight languages. We then extend coverage to the remaining 15 languages using LLMs with in-context learning. LFBx consists of two tasks: continuation-scored cloze for base models and round-robin pairwise preference for instruction-tuned models. Each test item contrasts the post-edit with the original machine translation and five synthetic distractors. The tasks separate models of similar sizes, with English-focused models being the weakest. Original machine translation is a challenging distractor even for strong models, while local reformulations and redundant insertions are the hardest synthetic distractors for several models. Native human annotators prefer post-edits over distractors in $92.5\%$ of nearly 800 pairwise comparisons. In a separate comparison across 11 languages, monolingual models trained on machine-translated data underperform size- and training-budget-matched models trained on cleaned web data by 11.7 percentage points.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38906" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38906v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="chain of thought" data-url="http://arxiv.org/abs/2612.39723" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">chain of thought <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39723" target="_blank" rel="noopener">Marlin: Recurrent KV Memory for Looped Language Models</a>
+      </h2>
+      <p class="authors">Konstantinos Sarantinos, Gregory Sarantinos</p>
+      <p class="abstract">Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. On unseen Wikipedia relations, Marlin raises conditioned composability to 83.0%, increases $e_1$-masked real-entity swap sensitivity, and lowers WikiText-2 perplexity. On short prompts on an H100 GPU, four-slot decoding runs 6.3 to 7.0x faster than fixed 24-token CoT. We also document limits on GSM8K, CRUXEval, low-data Greek, sparse SOCRATES coverage, and unmasked Wikipedia swaps. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39723" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39723v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="chain of thought" data-url="http://arxiv.org/abs/2612.38979" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">chain of thought <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38979" target="_blank" rel="noopener">From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models</a>
+      </h2>
+      <p class="authors">Tushar Abhishek, Anant Khandelwal, Manish Gupta</p>
+      <p class="abstract">Large reasoning models (LRMs) emit long chain-of-thought (CoT) traces, yet it is unclear which structural properties separate valid derivations from meandering failures. We introduce Reasoning Flow Networks (RFN), which split a mathematical reasoning trace into steps, label each step with one of 12 functional roles, and summarize the trace through three views: (1) Sequence view of role proportions, entropy, and diversity, ignoring step order; (2) Markov Transition Graph giving the probability that one role follows another; and (3) Semantic Graph linking essential steps by six directed relations that capture mathematical dependencies. Using features derived from these three views, we train classifiers to predict whether a trace reaches the correct answer on 40,312 DeepScaleR-1.5B-Preview traces from the DeepScaleR training set, and evaluate them without retuning on 20,514 traces from six unseen DeepSeek and Qwen models across five math benchmarks. Unlike LCoT2Tree, whose tree-based GNN takes token counts and step positions as input and so mixes structure with length, RFN can test structure alone. 19 structure-only Semantic Graph features reach 0.789 AUROC, exceeding step count (0.752), and the three views together reach 0.820 without length features and 0.884 with them. On three math contests, selecting the highest-scoring of 16 traces from each of four DeepSeek-R1-Distill-Qwen models raises exact-match accuracy over shortest-trace selection from 71.75% to 73.75%, and from 53.33% to 56.25% for challenging cases when at least two of the 16 traces are wrong.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38979" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38979v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="chain of thought" data-url="http://arxiv.org/abs/2612.38583" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">chain of thought <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38583" target="_blank" rel="noopener">Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?</a>
+      </h2>
+      <p class="authors">Boxuan Jiang, Lingyu Li, Yingyuan Pu, Yang Yao, Yan Teng, Xia Hu</p>
+      <p class="abstract">When must a language model write down an intermediate result to continue reasoning? We identify Reversal Blocking, a widespread asymmetry in reasoning without chain-of-thought (CoT). Along the same numerical trajectory, swapping which operation comes first (a lookup or a modular addition) drops accuracy from 76.5% to 16.0% in a looped model and 82.0% to 14.5% in a 27B non-looped model, even when a looped model chains six consecutive lookups in one forward pass. Across 31 Transformers from 13 families, every model blocks on some operation; 21 models from 10 families spanning a 250-fold parameter range stall on the same elementary arithmetic. Reversal Blocking exposes a gap between computing a result and reusing it. Internal serial composition requires intermediate results to form early enough and in a reusable representation. In the non-looped Transformers we inspect, most exact arithmetic emerges only in the final quarter of layers; in the two looped Transformers we analyze, it either completes after all loops end or fails to enter a reusable cross-pass state, so extra passes do not help. Invoking the model's own arithmetic module early and writing its result back into the loop restores composition with zero intermediate tokens. This distinction predicts which steps can vanish from CoT. After lightweight fine-tuning, a looped model (unlike a standard LLM) omits progressively more steps as passes grow while preserving accuracy. Yet which steps vanish matters: under an identical six-token budget on matched three-step chains, replacing the retained arithmetic result with a lookup drops accuracy from 100% to 37.5%. More broadly, a model's computational limits impose two nested structural lower bounds on CoT monitorability for accurate reasoning: some computations must leave their result on the page, while others must unfold their working across steps.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38583" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38583v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.39676" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39676" target="_blank" rel="noopener">Learning Efficient Linguistic Protocols for Agent Communication</a>
+      </h2>
+      <p class="authors">Zheng Wei Lim, Ivan Titov</p>
+      <p class="abstract">Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimensions of communication efficiency: sender output length, receiver processing effort, and architecture-specific decoding efficiency. Through curriculum-based reflective optimization, ELPAC learns human-readable communication protocols across multiple tasks without updating model parameters. Across five communication-intensive tasks and five model configurations, ELPAC reduces output token usage by 64% on average while maintaining comparable overall task performance. Our ablations suggest that receiver reasoning feedback can improve cross-task generalization or token efficiency, depending on the model, even when reasoning is disabled at inference time. Beyond token savings, ELPAC increases the number of tokens generated per denoising step by 74% for DiffusionGemma and the mean number of tokens accepted per verification round by 8--22% for speculative decoding models. Together, our work highlights the potential of natural language protocols for efficient and human-auditable multi-agent communication.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39676" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39676v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.39379" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39379" target="_blank" rel="noopener">Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning</a>
+      </h2>
+      <p class="authors">Yaoxin Wu, Yue Yu, Hexiang Li, Jie Gao, Yingqian Zhang, Zhiyuan Liu</p>
+      <p class="abstract">Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-specialized LLM agents select from grounded candidates and encode their choices, alternatives, evidence, and unresolved dependencies as decision contracts. A Cross-Domain Coordinator first provides global planning guidance and then reconciles these contracts into a joint contract under explicit authority constraints. The joint contract bounds downstream city-day composition and solver-assisted temporal-spatial scheduling, while deterministic controls validate decisions before execution and verify the materialized itinerary afterward. Detected violations are routed to the responsible decision scope for bounded revision and re-execution. The framework achieves Final Pass Rates of 74.40% on TravelPlanner and 59.44% on ChinaTravel. Ablations show that cross-domain coordination is critical for coupled multi-city decisions, whereas specialist LLM reasoning is most beneficial for semantically rich city-day planning.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39379" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39379v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.39325" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39325" target="_blank" rel="noopener">Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems</a>
+      </h2>
+      <p class="authors">Kashyap Manjusha, Murali Emani</p>
+      <p class="abstract">AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partition transfer costs, resource sharing across serving phases, latency targets, and wafer-scale decoding performance calibrated against published measurements. Our results show modeling fidelity can fundamentally change architectural conclusions. The estimated same-generation advantage of the best heterogeneous configuration drops from 34% under a simplified evaluator to just 1.3% under the full model. Similarly, a previously reported 1.93x result decreases to 1.70x, below the 1.72x achieved by a homogeneous B200 platform. Benefits of heterogeneity are workload-dependent. Pairing an FP64 GPU solver with a wafer-scale surrogate accelerates coupled AI+HPC workloads by 1.5-2.8x, while combining GPU prefill with wafer-scale decoding improves LLM serving by 1-4%. In contrast, training and FP64-intensive kernels perform best on homogeneous systems using their most suitable accelerator. Sensitivity analysis identifies per-layer wafer-scale decoding latency as critical: large wafer-scale partitions can deliver 19% gain or incur 10% loss. Across 118 LLM agent runs and three stochastic baselines, strong planners identify configurations within 1% of the homogeneous optimum in fewer than 50 evaluations, matching Bayesian optimization, while weaker planners terminate prematurely. These findings highlight the importance of workload-aware, constraint-aware modeling for evaluating heterogeneous AI-HPC architectures.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39325" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39325v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.39241" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39241" target="_blank" rel="noopener">Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies</a>
+      </h2>
+      <p class="authors">Debangshu Banerjee, Hrishi Sunder, Changming Xu, Gagandeep Singh</p>
+      <p class="abstract">Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on $τ^2$-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39241" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39241v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.39037" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39037" target="_blank" rel="noopener">Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation</a>
+      </h2>
+      <p class="authors">Jiaji Rao, Shengbang Liu, Yixian Zhang, Xinyu Shi, Chang Ge, Yuyang Yan, Yufan Chen, Zhilong Wan, Wenbo Li, Wenhao Tang, Yang Zhao, Gongyue Teng, Feng Gao, Ziyu Xiong, Guanghui Ren, Maoqing Yao, Yu Wang, Wenbo Ding, Chao Yu</p>
+      <p class="abstract">Embodied agents powered by foundation models have become a mainstream paradigm for generalizable robotic manipulation. However, long-horizon manipulation accumulates redundant multimodal context, causing prohibitive token costs, high latency, and degraded task performance. Existing context management methods for LLM agents rely on compression to preserve broad history for open-ended future requests. In contrast, embodied agents execute a fixed physical task requiring only sparse task-critical cues, for which summarization incurs unnecessary latency and information distortion. To this end, we introduce Selective Key Information Management (SKIM), an adaptive framework that constructs compact decision states for frozen embodied agents. Rather than compressing full trajectories, SKIM independently scores visual observations, textual plans, action feedback, and experience memory to select key records via cumulative score coverage thresholds. Beyond a training-free core, a lightweight reinforcement learning policy further adjusts these thresholds at each step across tasks and critical execution stages. Empirically, SKIM reduces input tokens by 53.0% and latency by 24.4% while improving average success rates by 8.3 percentage points on long-horizon simulation tasks, and raises real-world average success from 58.3% to 71.7% with 73.0% fewer input tokens and 55.0% lower latency, demonstrating efficient and scalable long-horizon manipulation.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39037" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39037v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.38940" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38940" target="_blank" rel="noopener">PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents</a>
+      </h2>
+      <p class="authors">Zeyu Zhu, Yi Sun, Jun Xia, Ceyu Xu, Yuan Xie</p>
+      <p class="abstract">Large-scale evaluation and reinforcement learning increasingly require serving hundreds of large language model (LLM) agents on a single host. Overlapping memory bursts during tool execution can produce substantial peaks, forcing hosts to reserve excessive memory to prevent out-of-memory (OOM) failures and limiting concurrency. We identify the temporal mismatch between scheduling decisions and actual memory demand, which may suspend tools too late to prevent peak overlap or reserve memory for too long, unnecessarily increasing user-perceived latency. To address this mismatch, we propose PeakShift, a proactive scheduling framework that reduces peak host memory demand through prediction-guided admission control with runtime feedback. A lightweight model predicts the distribution of peak memory demand, enabling an adaptive scheduler to intervene before substantial memory allocation occurs. By continuously refining reservations based on runtime observations, the scheduler employs elastic memory reservations, mitigating peak overlap while avoiding unnecessary delays. Across LLM agents powered by Qwen3-30B and DeepSeek-V4.1-flash, PeakShift reduces peak memory consumption by 24.6% on average relative to unscheduled execution, with only 3.3% average P90 latency overhead. Under fixed memory budgets, PeakShift increases OOM-free serving capacity by up to 82.4%.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38940" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38940v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.38804" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38804" target="_blank" rel="noopener">Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents</a>
+      </h2>
+      <p class="authors">Sriram Sundararajan, Anuj Nitin Bharambe, Sreerama Vyshnavi, Chakkarapani Vijayakumar</p>
+      <p class="abstract">An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. Tool rules determine what the agent may do; the users goal determines which actions belong in the task. We call a departure from that goal intent drift. Agentic Sentinel is a digital immunity framework for detecting and correcting drift during execution. The orchestrator supplies the task goal and constraints. Sentinel checks the request and proposed tool calls against that specification, which need not prescribe a single sequence of actions. It monitors tool entropy, intent divergence, a periodic pulse that tracks run length, and user feedback. A tri-weighted score combines evidence from the environment, the current run and past interventions. Through an agent-to-agent protocol, Sentinel can prompt reflection (Socratic), retain valid work and redirect the agent (Reconcile), restart from the goal (Sparsify), or hand the run to a human (Escalate). The agent keeps its model, tools and prompt templates. We evaluate the approach on a proprietary enterprise agent, a research agent using public data services, and standard agent benchmarks. The focus is recovery before an off-goal action becomes part of the deliverable.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38804" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38804v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.38798" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38798" target="_blank" rel="noopener">Interrogate, Then Read: Selective Observation Access for LLM Agents</a>
+      </h2>
+      <p class="authors">BHVSP Subrahmanyam, Saiankit Shankar, Neeraj Choudhary</p>
+      <p class="abstract">LLM agents often read an entire tool output to make a single next- action decision, even when most of it is irrelevant. In Interrogate, Then Read (ITR), the agent first sees a handle for the observation and asks a small set of typed questions about it. An open-weight System 1 decision model reads the observation and returns answer probabilities. A lightweight controller uses these probabilities, ob- servation length and, in one variant, action uncertainty to estimate whether reading the full text is worth its cost. We train the con- troller on paired decisions made with and without full observations. On web shopping, clinical records and a science simulator, we com- pare task completion, input tokens, and end-to-end latency against full reading, fixed confidence thresholds, and short summaries. The study examines when typed interrogation saves context and when errors in the System 1 model make direct reading necessary. Code is available at: https://anonymous.4open.science/r/interrogate-then- read-9705/</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38798" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38798v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.38706" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38706" target="_blank" rel="noopener">Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment</a>
+      </h2>
+      <p class="authors">Tuan Nguyen, The-Anh Ta, Long Tran-Thanh</p>
+      <p class="abstract">Deploying LLM agents often requires selecting responses that are helpful and meet relevant safety requirements. Approaches that score helpfulness and safety independently can miss whether a recommended action respects requirements of both sides: a response may state an appropriate warning while recommending an action that violates it. If two responses receive the same helpfulness and safety scores, a selection rule based only on those scores cannot tell them apart. We present Coupled Submodular Scoring (CoSS), a method for response selection based on the recent idea of submodular coupling in combinatorial optimisation. Submodularity captures diminishing returns, allowing requirements that cover the same information to share credit. Coupling extends the separate rules for valuing sets of helpful and safety requirements to a rule for valuing sets of requirement pairs. We assign each pair of one helpful and one safety requirement a score between 0 and 1 based on evidence in the answer, and CoSS combines these pair scores into a single response score, accounting for overlap among requirements. We compare CoSS with a weighted sum using the same answers and pair scores. The clearest difference appears when repeated content hides a missing step. On 200 constructed tasks requiring two actions, one answer covers both actions and the other repeats the first and omits the second. Under randomly sampled importance orders, the weighted sum prefers the complete answer in 42.9% of task-order comparisons, whereas CoSS does so in 100%. On real model answers, across nine importance orders estimated by an LLM, the selected answer changes in 2.5% of candidate sets for CoSS and 8.1% for the weighted sum, a 3.25-fold reduction.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38706" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38706v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="LLM agent" data-url="http://arxiv.org/abs/2612.38590" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">LLM agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38590" target="_blank" rel="noopener">Judge Before You Reuse: Experience Management with Decision Models for LLM Agents</a>
+      </h2>
+      <p class="authors">Haoting Zhang, Te Xu, Heng-Yu Lee, Jun Xiao, Niranjan Uma Naresh, Yunduan Lin</p>
+      <p class="abstract">An agent built on a large language model (LLM) that runs recurring tasks accumulates a history of completed attempts, each checked by a verifier to get the feedback. Reusing this history requires two judgments: which earlier steps apply to a new task, and whether the records support them. We propose the Experience Management Agent (EMA), a separate component that turns the history into a short package of cited advice for each task. The agent that executes the task stays unchanged. Inside EMA, a generative LLM writes the advice, and a decision model answers predefined questions about relevance and support with answer probabilities. EMA helped most when prior attempts were closely related to the current task. Because EMA judges applicability, its advice keeps improving as the history grows, where retrieval by similarity does not. A small package for each task also costs far less than a memory that the agent carries into every task. Practice on failed tasks improves the package further.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38590" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38590v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="agentic AI" data-url="http://arxiv.org/abs/2612.39205" data-type="review" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">agentic AI <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-review">review</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39205" target="_blank" rel="noopener">Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?</a>
+      </h2>
+      <p class="authors">Nicholas Chen</p>
+      <p class="abstract">AI agents increasingly propose scientific experiments, and scientists often decide which ones to pursue before outcomes are available. One criterion for delegating this review to a model is whether it agrees with a scientist as often as two independent reviews by that scientist agree with each other. We show that this criterion can certify a worse decision rule while rejecting a perfectly accurate one. We study a reviewer who sometimes correctly identifies whether an experiment would produce a hit in the assay and otherwise judges by plausibility. When careful review occurs less than half the time and plausibility sometimes disagrees with the outcome, the optimal predictor of approvals passes despite having lower balanced accuracy than a single review, while a model that predicts every outcome correctly fails. If reviews are independent and careful review is error-free with a constant rate below one half, four reviews per proposal identify the population hit rate without assays, whereas three do not. Recording the initial plausibility judgment reduces this requirement to two. In retrospective simulations on four genome-wide CRISPR screens, agents trained on approvals reach higher overall hit rates, but the fraction of their proposals that are hits outside a predefined set of plausible genes falls by 79% to 83%. The repeated-review results depend on these assumptions, which an LLM reviewer violates in our experiment.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39205" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39205v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="agentic AI" data-url="http://arxiv.org/abs/2612.38895" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">agentic AI <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38895" target="_blank" rel="noopener">Securing Agentic AI with OS-Level Intent-Driven Capabilities</a>
+      </h2>
+      <p class="authors">Miguel Lourenço, Matthias Neugschwandtner, Nuno Santos, Rodrigo Bruno</p>
+      <p class="abstract">AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security models, which were designed around static and identity-based authorization. Such authorization mechanisms are poorly suited to AI agents, whose resource needs can vary substantially depending on the agent's task and external environment. This mismatch has introduced a new class of security vulnerabilities, including indirect prompt injection and poisoned agent skills, which can lead to unauthorized actions such as data exfiltration and remote code execution. In this vision paper, we argue that securing agentic AI systems requires rethinking authorization at the operating-system boundary. We propose "intent-driven capabilities", a new authorization abstraction that dynamically derives task-specific resource bounds from the user's prompt and enforces least-privilege access. This approach provides a natural security foundation for next-generation agentic sandboxes.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38895" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38895v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="agentic AI" data-url="http://arxiv.org/abs/2612.38115" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">agentic AI <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38115" target="_blank" rel="noopener">SkillSpector: A Pre-Publication Security Control for Agent Skills</a>
+      </h2>
+      <p class="authors">Nir Paz, Keshav Pradeep, Narendran Raghavan, Ashley Nikirk, Yashraj Basavaraj Patil, Mohit Gupta</p>
+      <p class="abstract">Agent skills package procedural knowledge for large language model (LLM) agents in a form that can be discovered and loaded at inference time. They let agents acquire domain-specific workflows without retraining, but they also create a new software supply-chain surface: a skill may combine natural-language instructions, activation metadata, permission declarations, dependencies, and executable helper code. Existing scanners rarely reason across all of these together. We present SkillSpector, a pre-publication security scanner for agent skills. SkillSpector normalizes a skill bundle into a shared state and runs static pattern detectors, AST and taint analyzers, manifest consistency checks, metadata poisoning checks, supply-chain checks, and optional LLM-based semantic analyzers. Its taxonomy is grounded in OWASP guidance for LLM and agentic AI applications, MITRE ATLAS, and OSV.dev vulnerability data. It produces terminal, JSON, Markdown, and SARIF output, a 0-100 risk score, and 64 rule patterns across 16 categories. Deterministic analyzers form the enforcement core; LLM-backed analyzers are advisory signals for human review. Functional validation exercises distinct skill risk surfaces, an unlabeled 178-skill field exercise checks operability on real skill layouts, and a 1,058-trace internal CI/CD analysis characterizes finding distribution and reviewer workload on a benign-skewed catalog. We do not claim precision, recall, or ecosystem-scale accuracy without a labeled corpus. The goal is to make skill risk visible, reviewable, and actionable before publication or installation.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38115" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38115v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="autonomous agent" data-url="http://arxiv.org/abs/2612.39179" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">autonomous agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39179" target="_blank" rel="noopener">The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents</a>
+      </h2>
+      <p class="authors">Malvika Singh</p>
+      <p class="abstract">Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negligence, evasion or compromise. We call this investigative omission and formalize it with Value of Information (VoI). We propose Interventional Omission Verification (IOV), which forks the agent's session, performs the omitted action for real and checks whether the outcome changes. We also release AgentInsiderBench, a synthetic benchmark with exact ground-truth VoI. Experiments show that commission-only detectors miss most omission-heavy behavior, that 18.6% of flagged omissions change the investigation outcome, that the agent scaffold alone shifts adequacy by up to 0.166, and that a single-agent detector recalls only 1.0\% of collusive team failures. Two results are negative: VoI weighting ties a naive count of omissions, and loses to it under distribution shift.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39179" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39179v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="autonomous agent" data-url="http://arxiv.org/abs/2612.38593" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">autonomous agent <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38593" target="_blank" rel="noopener">Security Reference Architecture of a Quantum-Centric Supercomputing System</a>
+      </h2>
+      <p class="authors">Frederico Araujo, Jonathan Bootle, Beat Buesser, Phillip Gajland, Hani Jamjoom, Michael V. Le, Ian Molloy, Wojciech Ozga, Elaine Palmer, Marc Stoecklin, Jerry M. Chow, Alessandro Curioni, Priya Nagpurkar, Josyula R. Rao</p>
+      <p class="abstract">Quantum-centric supercomputing (QCSC) combines classical and quantum compute resources in scientific workflows in- creasingly shaped by autonomous agents and cross-organizational collaboration. Securing these workflows requires governing agent authority, preserving stakeholder restrictions on shared assets and assuring execution across computational and physical-control boundaries. We present a security reference architecture grounded in a representative quantum workload simulation. We develop a threat model and derive security requirements guided by estab- lished protection principles. The architecture combines negotiated stakeholder policies, attestation-gated asset release, and auditable provenance with controls for agent governance and hybrid execu- tion assurance. We outline a research agenda for realizing these protections and examine their applicability to federated scientific infrastructure such as the DOE Genesis Mission.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38593" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38593v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="multi-agent system" data-url="http://arxiv.org/abs/2612.39527" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">multi-agent system <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39527" target="_blank" rel="noopener">Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation</a>
+      </h2>
+      <p class="authors">Filip Cano, Tomasz Zurek, Thomas A. Henzinger</p>
+      <p class="abstract">Trust in multi-agent systems is often represented as a single reputation score, obscuring its task-dependent, relational, and belief-based nature. This paper introduces a formal framework for modelling trust through repeated interactions under partial observability. The framework distinguishes trust, understood as a trustor's evolving belief, from trustworthiness, represented through three latent dimensions: competence, benevolence, and integrity. The interaction process is formulated as a partially observable stochastic game, with Bayesian filtering used to update agents' beliefs after each observation. An illustrative delegation scenario demonstrates how observed refusal changes beliefs about the trustee's values and benevolence. The proposed framework provides a multidimensional, task-sensitive basis for trust-aware collaborative decision-making among artificial agents.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39527" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39527v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="retrieval augmented generation" data-url="http://arxiv.org/abs/2612.39410" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">retrieval augmented generation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39410" target="_blank" rel="noopener">E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation</a>
+      </h2>
+      <p class="authors">Pranav Vinodh</p>
+      <p class="abstract">Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill latency, and distractor noise. We present E-LongRAG, a post-retrieval filtering pipeline that separates coarse retrieval from prompt construction. It combines multi-passage pooled dense indexing with Okapi BM25 via Reciprocal Rank Fusion (RRF), splits retrieved chunks into paragraphs scored by a 22M-parameter MiniLM cross-encoder, and filters them using a query-adaptive threshold $τ(q) = \max(τ_{\min}, μ_s - ασ_s)$ with cosine deduplication. On 200 HotpotQA validation queries with Qwen2.5-1.5B-Instruct, E-LongRAG cuts prompt length by 70%, lowers end-to-end GPU latency by 1.8x, preserves Exact Match (46.0%), and raises Answer Token F1 from 25.0% to 34.0%. In 8,000-token haystack tests across five depths, it keeps accuracy constant across all positions while running 2.95x faster. An optional 50% cascade pre-pruning step further cuts prompt length by 81% and reduces cross-encoder latency by 30%.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39410" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39410v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="retrieval augmented generation" data-url="http://arxiv.org/abs/2612.39079" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">retrieval augmented generation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39079" target="_blank" rel="noopener">Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG</a>
+      </h2>
+      <p class="authors">Tendai Mukande, Blessed Ziyambe, Ruvimbo Maud Munetsi, Noel O'Connor</p>
+      <p class="abstract">Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages. To address these issues, we propose RMMMCHM, a causal hypergraph memory framework for self-evolving multimodal MMRAG. RM$^3$CHM captures higher-order relationships across entities, modalities, and languages. Experimental evaluation shows that RMMMCHM improves retrieval and generation performance compared to state-of-the-art baselines.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39079" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39079v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="retrieval augmented generation" data-url="http://arxiv.org/abs/2612.38955" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">retrieval augmented generation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38955" target="_blank" rel="noopener">DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation</a>
+      </h2>
+      <p class="authors">Andrew Brown, Christopher Baker, Karen Rafferty, Barry Devereux</p>
+      <p class="abstract">Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation (RAG) over visually structured documents across document-structure representation, supporting-evidence retrieval, and answer generation. Methods: The benchmark contains 80 reports and 1,559 evidence-linked question-answer instances. Six layout systems are evaluated against a human-refined reference representation, retrieval is assessed across lexical, dense, structure-aware, multimodal, and page-image approaches, and selected retrieval outputs are evaluated under controlled generation conditions alongside no-evidence and reference-support settings. Results: Page-macro BBox-F1@0.50 reaches 86.0% on Annual Reports and 89.3% on Professional Services Reports, whereas element-type classification and structural-depth recovery show greater variation across conditions. Supporting-evidence retrieval varies with retrieval-unit construction and contextual extent. LLM-as-a-judge accuracy increases from 22.19% without document evidence to 74.86-87.24% with retrieved evidence and 92.82% under the reference-support oracle. Conclusion: Persistent element-level provenance provides a common element-level evidential reference for diagnosing representation, retrieval, and generation failures in document RAG while allowing systems to use different internal representations and retrieval units.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38955" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38955v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="retrieval augmented generation" data-url="http://arxiv.org/abs/2612.38516" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">retrieval augmented generation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38516" target="_blank" rel="noopener">BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation</a>
+      </h2>
+      <p class="authors">Tingkai Mu, Lesen Zhao, Jun Xu</p>
+      <p class="abstract">Retrieval-Augmented Generation (RAG) remains challenging for complex multi-hop question answering, where evidence is scattered across multiple passages, entities, and reasoning steps. Existing graph-based or decomposition-based RAG methods often suffer from weakly grounded subquestion decomposition, local confidence-based expansion, and noisy graph retrieval. We propose BayesianRAG, a community-grounded probabilistic framework that models multi-hop RAG as adaptive answerability estimation over a query tree. BayesianRAG uses graph communities to guide decomposition and retrieval, estimates both local answerability and root-level contribution for each query-tree node, propagates answerability beliefs to estimate the root posterior, and applies Expected Posterior Improvement to select globally useful nodes for further retrieval. Experiments on four multi-hop QA benchmarks show that BayesianRAG improves answer quality and evidence recall over strong RAG and reasoning baselines, with ablations confirming the effectiveness of its key components.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38516" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38516v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="retrieval augmented generation" data-url="http://arxiv.org/abs/2612.38304" data-type="review" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">retrieval augmented generation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-review">review</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38304" target="_blank" rel="noopener">Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task</a>
+      </h2>
+      <p class="authors">Sijie Tao, Hanpei Fang, Atsuya Ishikawa, Nuo Chen, Ziliang Zhao, Yujia Zhou, Young-In Song, Tetsuya Sakai</p>
+      <p class="abstract">This paper provides an overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct) task, a new pilot task that evaluates the confidence scores of responses returned by RAG (Retrieval-Augmented Generation) systems. The task hosted two subtasks: PR (Passage Retrieval) and AC (Answering with Confidence). Eight teams participated in the task; the results represent efforts from seven countries.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38304" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38304v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="model serving" data-url="http://arxiv.org/abs/2612.39579" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">model serving <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39579" target="_blank" rel="noopener">SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving</a>
+      </h2>
+      <p class="authors">Zhuofan Zhao, Yang Xu, Hongli Xu, Yonghai Gong</p>
+      <p class="abstract">Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT). Fetching KV state from an SSD can be slower than recomputation. A prefetch timeout lets SGLang recompute missing KV state, but a blocking read can still fetch pages the server discards. Even pages fetched in time may be evicted from DRAM before use. Hit rates and aggregate read amplification mask this distinction. On a Mooncake workload dominated by transfer discards, stopping slow reads yields higher goodput than prioritizing ready requests. The opposite holds when evictions dominate on a second workload. This reversal motivates us to develop SluiceKV , a control plane that coordinates storage I/O and GPU admission for requests with different TTFT targets. In SluiceKV , its Page Lifecycle Ledger distinguishes transfer discards from evictions before use. SluiceKV considers advancing ready requests only after observing such evictions. It limits these promotions based on urgent request's wait times. When a read threatens a deadline and recomputation appears faster, StreamRelease coordinates early stopping across tensor-parallel ranks. The ranks retain the longest contiguous prefix they all confirm. SluiceKV splits background writes so reads can proceed between chunks. We evaluate SluiceKV on three models. With Llama 3.1 8B on a SATA SSD, SluiceKV raises mean TTFT target attainment from 91.46% under SGLang's native write-through policy to 94.38%. Disk read volume falls by 37.4%. Write volume increases, as does the 95th percentile of each request's longest inter-token gap.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39579" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39579v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39768" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39768" target="_blank" rel="noopener">MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</a>
+      </h2>
+      <p class="authors">Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel</p>
+      <p class="abstract">We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39768" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39768v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39765" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39765" target="_blank" rel="noopener">SolarWM-Lite: Less Is More for Interactive World Models</a>
+      </h2>
+      <p class="authors">Junchao Huang, Shengju Qian, Zixin Zhang, Zhuoran Zhao, Guian Fang, Dongyue Lu, Xinye Li, Yue Su, Xianghao Kong, Yihua Du, Zhuotao Tian, Xinting Hu, Shaoshuai Shi, Xin WANG, Li Jiang</p>
+      <p class="abstract">Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancing event-rich dynamics, aligned audio, and clean camera motion. This reduces FVD by 23% with one-fifth the bidirectional adaptation steps while preserving MiniMax-H3's native audio-video and text-prompted event generation capabilities. For capabilities, we train each LoRA once on the teacher-forced causal model and plug it directly into the distilled 4-step student, adding text-triggered events or scene memory without re-distillation. Experiments show that our bidirectional model ranks first on the short-clip WBench benchmark, and our 4-step student with Memory LoRA ranks first on the long-rollout Orbia benchmark while generating 768p video at 24.4 FPS.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39765" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39765v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39660" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39660" target="_blank" rel="noopener">Interpretable Speaker Verification via a Structured Speaker World Model</a>
+      </h2>
+      <p class="authors">Yang Liu, Florian Pinel, Li Wan, Ming Sun, Ankur Bansal, Surya Appini, Yiteng Huang, Yong Xu, Yangyang Shi, Saurabh Adya, Florian Metze, Ahmed Aly</p>
+      <p class="abstract">Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or acoustic condition while holding the other factors fixed. A layer-wise analysis of WavLM-large first reveals substantial variation in speaker discriminability, with layer 2 yielding 4.04% EER compared with 13.50% at the final layer. Post-hoc probes show particularly strong speaker separation: the speaker state achieves 99.9% speaker-probe accuracy with nearly zero probe-accessible phonetic and environment information, while content and environment remain partially entangled. Controlled-pair regularization reduces LibriSpeech EER from 1.18% to 0.55%. Moreover, the learned speaker-state prediction residual transfers to zero-shot speaker change detection (SCD), achieving 0.451 F1 on the AMI test set with a 0.5 s collar, compared with 0.340 for a matched embedding-based signal. These results show that structured predictive modeling with controlled factor variation can expose differentiated latent structure, improve speaker verification, and provide reusable speaker dynamics.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39660" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39660v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39633" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39633" target="_blank" rel="noopener">The Geometry of Action-Induced Change in World Models</a>
+      </h2>
+      <p class="authors">Yupu Yao, Lu Cheng</p>
+      <p class="abstract">World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally low-dimensional even when states are high-dimensional, and that the dominant response subspaces rotate across physical configurations. Motivated by this geometry, we introduce the Locally Linear WM (L$^2$WM), which preserves the full latent state through a residual connection while factoring each transition into a history-conditioned low-rank update subspace and an action-dependent coordinate mixer. This separation lets candidate actions be encoded in parallel without discarding recurrent state updates. Across four benchmarks, L$^2$WM reaches 93.3% average planning success across three seeds, improving on LeWM by 10.0 percentage points while cutting mean planning latency by a factor of 9.66. Holding the learned update subspace fixed along a rollout lowers planning success by 5.9 percentage points and degrades multi-step action ranking. The local geometry of action-induced change thus offers a practical principle for designing fast, accurate WMs.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39633" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39633v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39578" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39578" target="_blank" rel="noopener">WorldVerse: Any Views To Compose, One World To Traverse</a>
+      </h2>
+      <p class="authors">Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin, Junta Wu, Lue Fan, Chunchao Guo, Tengfei Wang, Zhaoxiang Zhang</p>
+      <p class="abstract">Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for streaming, long-horizon exploration. Experiments show that WorldVerse excels in single-image exploration with precise camera control and spatial memory, sparse-view novel view synthesis, and 3DGS enhancement. Our project page is available at https://world-verse.github.io.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39578" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39578v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39492" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39492" target="_blank" rel="noopener">FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation</a>
+      </h2>
+      <p class="authors">Jiaju Yin, Ke Zhang, Jie Tan, Lixin Xu, Renjing Xu</p>
+      <p class="abstract">Dexterous in-hand manipulation policies enable robots to reorient objects without setting them down, a skill needed in everyday tasks such as flipping a pencil to use its eraser. Many existing methods rely on model-free reinforcement learning, but training a policy this way can take hours even for a single object. We present FastWhirl, a pipeline for fast and stable policy learning that uses a differentiable hand-object world model to trace how finger commands affect object motion over several steps. Rapid changes in contact can cause gradients to explode, so we recompute finger positions and velocities relative to the object's surface and clip gradients at each predicted step. To improve generalization to unseen objects, we train the policy with two world models and give more weight to the lower predicted return. On a single NVIDIA RTX 5090, FastWhirl reaches a 90% goal success rate in simulation after 28.7 minutes of single-object training and 3.09 hours of multi-object training. Our universal policy transfers zero-shot from simulation to a physical robotic hand and reliably reorients objects of different shapes.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39492" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39492v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39254" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39254" target="_blank" rel="noopener">MV-JEPA: A World Model for Planning across Observation Conditions</a>
+      </h2>
+      <p class="authors">Kaibo Xiang, Qingfeng Liu</p>
+      <p class="abstract">Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Predictive Architecture (MV-JEPA), a latent world model for planning across observation conditions. The key idea is cross-view prediction. Given synchronized views of a trajectory, MV-JEPA makes a single action-conditioned prediction per view at each time step and matches it to the latent representations of the next world state across all views. We show that the resulting prediction loss decomposes exactly into a consensus prediction term and a pairwise alignment term, explaining how cross-view prediction encourages invariance to observation conditions. At planning time, MV-JEPA requires only a single current view and one goal image. Across three simulated environments, mean planning success under mismatched observation conditions is 1.2% for the original LeWorldModel and 0.6% for a baseline trained on both views without cross-view prediction. With the same paired training data, MV-JEPA outperforms this baseline under mismatched conditions in all 18 combinations of environment, model capacity and training seed. Its mean success rate reaches 28.6% under mismatched conditions, close to its 27.4% under matched conditions.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39254" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39254v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39173" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39173" target="_blank" rel="noopener">DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models</a>
+      </h2>
+      <p class="authors">Haobo Li, Yanhong Zeng, Zeyu Lou, ZePeng Lin, Haoran Qian, Qin Zhao, Zhihao Xie, Zhipeng Zhang</p>
+      <p class="abstract">Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploited: the model learns to suppress hard-to-predict arm motion, which raises the reward while contradicting the given actions. Motivated by these findings, we propose DreamTamer, a reinforcement learning (RL) post-training method that decides \emph{where} to learn, by concentrating optimization on the outcome-determining early steps, and \emph{what} to learn, by combining visual similarity with a motion reward and penalizing low-quality samples. On Ctrl-World, DreamDojo, and Genie Envisioner, DreamTamer improves both mean and worst-of-four prediction quality and substantially reduces variance across seeds. Ablations show that each component contributes and that DreamTamer outperforms Flow-GRPO-fast with fewer training steps. Experiments on real-robot trajectories from RoboArena show that its predictions preserve the outcome of the real execution more often, raising success recall from 72.7\% (Ctrl-World) and 81.3\% (PersistWorld) to 90.6\%. All training and evaluation code and model checkpoints are publicly available at https://github.com/robbyant-research/DreamTamer.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39173" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39173v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39166" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39166" target="_blank" rel="noopener">Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos</a>
+      </h2>
+      <p class="authors">Junlin He, Zikang Wang, Delin Zhao, Zhengrong Yue, Shaobin Zhuang, Xiaoyu Chen, Yali Wang</p>
+      <p class="abstract">Spatial reasoning is an important problem for world modeling and embodied AI. Despite recent progress, most existing approaches operate on a fixed set of sampled frames, lacking in-depth exploration of the relevant 3D space in videos for reliable reasoning. To alleviate this problem, we introduce Re3D, a training-free agent system for spatial reasoning via Recursive 3D-guided evolution, which alternates between measuring on a 3D map and updating this map with newly selected frames. Specifically, Re3D comprises three core agents. First, a Perceiver agent leverages tools to parse clues from the current frames and measures the current 3D map to identify missing clues. Second, a Reconstructor agent explores new frames relevant to the missing clues and uses them to update the 3D map with complementary evidence. The two agents repeat this cycle to refine the map from coarse to fine. Finally, a Reasoner agent receives the clues verified by an Evidence Gate to achieve robust spatial reasoning. Without any training, Re3D achieves state-of-the-art results on four spatial reasoning benchmarks, surpassing spatial MLLMs, agents, and even several closed-source models. For example, Re3D reaches 73.9 on VSI-Bench, surpassing Cambrian-S (67.5) and GPT-5.4 (55.5). It also reaches 46.3 on STI-Bench, 45.9 on UCS-Bench, and 49.1 on OVO-S-Bench, the best among open-weight approaches.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39166" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39166v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="world model" data-url="http://arxiv.org/abs/2612.39117" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">world model <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.39117" target="_blank" rel="noopener">CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking</a>
+      </h2>
+      <p class="authors">Hongrui Liang, Yunfeng Yan</p>
+      <p class="abstract">Dual-modality tracking over visible and thermal infrared imagery relies on current-frame appearance matching and therefore loses targets during prolonged simultaneous outages. To bridge such outages, we propose CoastWM, a 17.69M-parameter Cross-Modal Outage-Aware Spatiotemporal World Model pairing a frozen dual-modality observer with a learnable dynamics module. From a short observation history, CoastWM sequentially predicts optical flow, warps observer features via forward splatting to estimate relative 3D point maps, and generates future latent features. Differential template readout decodes these latent features into multi-step motion priors, followed by damped velocity extrapolation beyond the rollout horizon. During online inference, pixel-level self-detection, on-demand rollout, and anti-deadlock gating coordinate tracking, coasting, and relocking without external outage flags. Evaluations on LasHeR, zero-shot VTUAV sequences, and real-world unmanned aerial vehicle clips show that CoastWM outperforms larger Transformer trackers under dual-modality outages while preserving clean-sequence accuracy at low rollout overhead. The project page, code, and pretrained models are available at https://liang208263769-bit.github.io/CoastWM.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.39117" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.39117v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="attribution modeling" data-url="http://arxiv.org/abs/2612.37768" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-22</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">attribution modeling <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.37768" target="_blank" rel="noopener">(Why) Are AI Models Dishonest?</a>
+      </h2>
+      <p class="authors">Jingyuan Cai, Balaji Padmanabhan</p>
+      <p class="abstract">Large language models may generate "dishonest" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that attention modestly raises honesty. Testing three closed commercial models, we further find that rates of lying differ widely despite similar accuracy. These findings locate the source of model dishonesty in how a model weighs its context against its prior, and imply that preventing it requires accountability from those who shape the model's context, not only from those who train it. They also suggest that persuasion drives much of this behavior rather than coercion. If so, models may not be dishonest in the way humans are: rather than knowingly stating falsehoods, they update their beliefs based on given contexts.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.37768" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.37768v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="chain of thought" data-url="http://arxiv.org/abs/2612.37911" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-22</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">chain of thought <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.37911" target="_blank" rel="noopener">SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing</a>
+      </h2>
+      <p class="authors">Ni Ma, Chen-Tse Tsai, Yeu-Chern Harn, Chirag Gupta, Prabhanjan Kambadur, Ioana Baldini, David Rosenberg, Camilo Ortiz</p>
+      <p class="abstract">Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.37911" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.37911v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="multi-agent system" data-url="http://arxiv.org/abs/2612.38051" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-22</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">multi-agent system <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.38051" target="_blank" rel="noopener">Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics</a>
+      </h2>
+      <p class="authors">Andrius Tamošiūnas</p>
+      <p class="abstract">Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is an open question. We introduce MAS-Babel, an open-source library of common multi-agent architectures, and use it to compare MAS with single models on benchmarks of theoretical physics (quantum field theory, high-energy physics and cosmology) and competition-level mathematics. We generally find that MAS can outperform single models in many scenarios, but at a significant cost. We also identify an MAS architecture, the agreement cascade, which achieves performance comparable to the best tested single model at 33-61% of its cost. Finally, a meta-analysis is performed to determine when and how MAS make mistakes.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.38051" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.38051v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="retrieval augmented generation" data-url="http://arxiv.org/abs/2612.37936" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-22</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">retrieval augmented generation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.37936" target="_blank" rel="noopener">Mapper-Based Chunking for Retrieval-Augmented Generation: A Topological Approach to Text Segmentation</a>
+      </h2>
+      <p class="authors">Yilber Díaz Morera, Julián Bojaca Mejía, Fernando Díaz Morera, Emiliano Rodríguez Arango</p>
+      <p class="abstract">This work evaluates the Mapper algorithm from Topological Data Analysis (TDA) as a text segmentation strategy for Retrieval-Augmented Generation (RAG) over Spanish-language documents that lack explicit structure. Fixed-size chunking, the predominant technique in frameworks such as LangChain, is agnostic to semantic content. We built retrieval units from the Mapper graph of sentence embeddings produced by the open-source multilingual-e5-large model, using three strategies ($M_1$, $M_2$, $M_4$), and compared them with fixed-size and semantic baselines on a corpus of 1733 sentences and 320 test queries, after calibrating every method on a separate set of queries. Retrieval was compared at equal token budgets. Mapper did not outperform the best fixed-size baseline: $M_1$ was close to one-sentence chunks under small budgets and fell behind three-sentence chunks under large ones, and expanding retrieval along the Mapper graph added no signal beyond direct similarity of e5 embeddings. On segmentation, $M_1$ and $M_2$ produced chunks with higher internal coherence than random contiguous blocks, and all Mapper strategies placed cuts at points of lower similarity between adjacent sentences than random cuts, but they did not reproduce the reference boundaries between answers. We also found that Mapper's parameters must be calibrated to the embedding model: the usual clustering threshold disabled clustering under e5. These results characterize what topological segmentation captures and where it falls short, rather than establishing a retrieval advantage.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.37936" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.37936v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+    <article class="card" data-keyword="retrieval augmented generation" data-url="http://arxiv.org/abs/2612.37853" data-type="research" data-industry="0" data-source="arxiv">
+      <div class="card-meta">
+        <span class="date">2026-12-22</span>
+        <span class="keyword editable-keyword" onclick="openKwEdit(event,this)">retrieval augmented generation <span class="edit-hint">&#9662;</span></span>
+        <span class="type-badge type-research">research</span>
+        
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star this paper">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="http://arxiv.org/abs/2612.37853" target="_blank" rel="noopener">Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions</a>
+      </h2>
+      <p class="authors">Thiago B. Pereira, Maria Laura P. V. Lima, Frederico L. Strey, Elaine C. R. de Oliveira, Frederico G. A. Comério, Hilário T. A. de Oliveira, Thiago M. Paixão</p>
+      <p class="abstract">Retrieval-augmented generation (RAG) is a natural approach for chatbots that answer questions about public regulations. Normative collections, however, constitute a particularly challenging domain because they usually combine running text with tables and figures, and their answers often depend on relations among acts spread across several documents. This paper investigates RAG for the regulatory documents of a Brazilian federal agency. We propose a pipeline that combines typed chunks with contextual descriptions, hybrid dense and sparse retrieval suited to the identifiers of normative acts, and an optional knowledge graph in which acronyms and full names of entities are unified. To evaluate the proposed pipeline, we developed a methodology to generate questions according to different user profiles and built a benchmark of 200 questions in Brazilian Portuguese, including multi-hop and multi-intent questions and questions that depend on tables and images. The proposed pipeline and RAG-Anything significantly outperformed four additional baselines in all metrics judged by an LLM, with the largest gaps on questions that depend on tables and on hard questions. Evidence from the knowledge graph did not significantly improve either pipeline.</p>
+      <div class="card-links">
+        <a href="http://arxiv.org/abs/2612.37853" target="_blank" rel="noopener">Abstract</a>
+        <a href="https://arxiv.org/pdf/2612.37853v1" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </article>
+  </section>
+
   <section class="run-group">
     <h2 class="run-header">Week of 2026-12-23</h2>
     
@@ -557227,8 +558399,165 @@ or equivalently, up to universal constants, of order \[
       <option value="ml-engineering">ml-engineering</option>
       </select>
     </div>
-    <p class="stats" id="industry-stats">4378 items &bull; last updated 2026-12-23 06:54 UTC</p>
+    <p class="stats" id="industry-stats">4386 items &bull; last updated 2026-12-24 07:10 UTC</p>
     
+  <section class="run-group">
+    <h2 class="run-header">Week of 2026-12-24</h2>
+    
+    <article class="card industry-item" data-keyword="industry-blog" data-url="https://www.modernretail.co/marketing/2026-was-the-year-of-analog-activities-and-retailers-capitalized-on-the-trend/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-24</span>
+        <span class="keyword">industry-blog</span>
+        <span class="feed-badge">Modern Retail</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://www.modernretail.co/marketing/2026-was-the-year-of-analog-activities-and-retailers-capitalized-on-the-trend/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" target="_blank" rel="noopener">2026 was the year of analog activities, and retailers capitalized on the trend</a>
+      </h2>
+      <p class="abstract">Digital fatigue fueled demand for crafts, games, vinyl and cards in 2026. This is how retailers and brands leaned into analog products and activities.</p>
+      <div class="card-links">
+        <a href="https://www.modernretail.co/marketing/2026-was-the-year-of-analog-activities-and-retailers-capitalized-on-the-trend/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="industry-blog" data-url="https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-24</span>
+        <span class="keyword">industry-blog</span>
+        <span class="feed-badge">Modern Retail</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" target="_blank" rel="noopener">Lowe’s breaks into venture capital investing (again)</a>
+      </h2>
+      <p class="abstract">Lowe’s is joining big-box giants Walmart and Home Depot in deploying its own capital venture program, investing in areas like e-commerce, loyalty, customer experience, Pro tools, supply chain and store operations.</p>
+      <div class="card-links">
+        <a href="https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="industry-blog" data-url="https://www.modernretail.co/marketing/brands-holiday-revenue-sms-flash-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-24</span>
+        <span class="keyword">industry-blog</span>
+        <span class="feed-badge">Modern Retail</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://www.modernretail.co/marketing/brands-holiday-revenue-sms-flash-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" target="_blank" rel="noopener">Brands leverage SMS for targeted holiday flash sales</a>
+      </h2>
+      <p class="abstract">A number of e-commerce brands used targeted SMS flash sales, personalized promos and exclusive perks to boost holiday conversions and loyalty.</p>
+      <div class="card-links">
+        <a href="https://www.modernretail.co/marketing/brands-holiday-revenue-sms-flash-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="llm" data-url="https://openai.com/index/animating-worlds" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">OpenAI Blog</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener">Animating worlds</a>
+      </h2>
+      <p class="abstract">A deeper preview of how artists can use AI to create and refine fully editable animations.</p>
+      <div class="card-links">
+        <a href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="llm" data-url="https://openai.com/index/surprising-agent-behavior-in-eim1" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">OpenAI Blog</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener">A Sonnet for Another Machine</a>
+      </h2>
+      <p class="abstract">OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>
+      <div class="card-links">
+        <a href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="llm" data-url="https://simonwillison.net/2026/Dec/23/datasette-edit/" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">Simon Willison</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://simonwillison.net/2026/Dec/23/datasette-edit/" target="_blank" rel="noopener">Datasette Edit (Datasette Advent Day 23)</a>
+      </h2>
+      <p class="abstract">Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent</p>
+      <div class="card-links">
+        <a href="https://simonwillison.net/2026/Dec/23/datasette-edit/" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="llm" data-url="https://simonwillison.net/2026/Dec/23/boris-cherny/" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword">llm</span>
+        <span class="feed-badge">Simon Willison</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://simonwillison.net/2026/Dec/23/boris-cherny/" target="_blank" rel="noopener">Quoting Boris Cherny</a>
+      </h2>
+      <p class="abstract">When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming</p>
+      <div class="card-links">
+        <a href="https://simonwillison.net/2026/Dec/23/boris-cherny/" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+    <article class="card industry-item" data-keyword="industry-blog" data-url="https://www.modernretail.co/sponsored/qa-how-returns-can-shift-from-a-cost-center-into-a-revenue-opportunity/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" data-type="industry" data-industry="1" data-source="industry">
+      <div class="card-meta">
+        <span class="date">2026-12-23</span>
+        <span class="keyword">industry-blog</span>
+        <span class="feed-badge">Modern Retail</span>
+        <div class="card-actions">
+          <button class="btn-star"   onclick="toggleStar(this)" title="Star">&#9733;</button>
+          <button class="btn-keep"   onclick="setStatus(this, 'kept')">&#10003; Keep</button>
+          <button class="btn-remove" onclick="setStatus(this, 'removed')">&#10005; Remove</button>
+        </div>
+      </div>
+      <h2 class="card-title">
+        <a href="https://www.modernretail.co/sponsored/qa-how-returns-can-shift-from-a-cost-center-into-a-revenue-opportunity/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" target="_blank" rel="noopener">Q&amp;A: How returns can shift from a cost center into a revenue opportunity</a>
+      </h2>
+      <p class="abstract">Sponsored by Swap Shoppers increasingly consider returns and delivery protection part of the purchase experience, rather than services that come into play after an order arrives. Eighty-two percent of consumers said free returns are a major consideration when making a purchase, according to the 2025 Retail Returns Landscape report. At the same time, retailers face […]</p>
+      <div class="card-links">
+        <a href="https://www.modernretail.co/sponsored/qa-how-returns-can-shift-from-a-cost-center-into-a-revenue-opportunity/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss" target="_blank" rel="noopener">Read article &#8594;</a>
+      </div>
+    </article>
+  </section>
+
   <section class="run-group">
     <h2 class="run-header">Week of 2026-12-23</h2>
     
@@ -641631,7 +642960,7 @@ or equivalently, up to universal constants, of order \[
       <option value="startup">startup</option>
       </select>
     </div>
-    <p class="stats" id="startup-stats">2225 items &bull; last updated 2026-12-23 06:54 UTC</p>
+    <p class="stats" id="startup-stats">2225 items &bull; last updated 2026-12-24 07:10 UTC</p>
     
   <section class="run-group">
     <h2 class="run-header">Week of 2026-12-17</h2>
@@ -685091,7 +686420,7 @@ or equivalently, up to universal constants, of order \[
         sec.classList.toggle('hidden', !sec.querySelector('.card:not(.hidden)')));
       const label = kw
         ? visible + ' paper' + (visible !== 1 ? 's' : '') + ' in “' + kw + '”'
-        : visible + ' papers • last updated 2026-12-23 06:54 UTC';
+        : visible + ' papers • last updated 2026-12-24 07:10 UTC';
       document.getElementById('arxiv-stats').textContent = label;
     }
 
@@ -685110,7 +686439,7 @@ or equivalently, up to universal constants, of order \[
       });
       document.querySelectorAll('#panel-industry .run-group').forEach(sec =>
         sec.classList.toggle('hidden', !sec.querySelector('.card:not(.hidden)')));
-      document.getElementById('industry-stats').textContent = visible + ' items • last updated 2026-12-23 06:54 UTC';
+      document.getElementById('industry-stats').textContent = visible + ' items • last updated 2026-12-24 07:10 UTC';
     }
 
     // Startup filter
@@ -685128,7 +686457,7 @@ or equivalently, up to universal constants, of order \[
       });
       document.querySelectorAll('#panel-startup .run-group').forEach(sec =>
         sec.classList.toggle('hidden', !sec.querySelector('.card:not(.hidden)')));
-      document.getElementById('startup-stats').textContent = visible + ' items • last updated 2026-12-23 06:54 UTC';
+      document.getElementById('startup-stats').textContent = visible + ' items • last updated 2026-12-24 07:10 UTC';
     }
 
     // Keyword override (arXiv panel only)
