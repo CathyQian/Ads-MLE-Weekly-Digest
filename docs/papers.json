@@ -446439,5 +446439,356 @@
       "Casper Harteveld"
     ],
     "article_type": "review"
+  },
+  {
+    "title": "Motion World Models for Robot Control",
+    "abstract": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
+    "url": "http://arxiv.org/abs/2612.41448",
+    "pdf": "https://arxiv.org/pdf/2612.41448v1",
+    "keyword": "diffusion model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Xiang Li",
+      "Yichi Zhang",
+      "Kanchana Ranasinghe",
+      "Ryan Burgert",
+      "Michael S. Ryoo"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+    "abstract": "Text-to-video diffusion models rely on prompts that often leave scene layout and motion underspecified. We propose Prax, a framework where a multimodal large language model (MLLM) autoregressively predicts continuous visual tokens as direct conditioning for a video diffusion transformer. This direct interface avoids both quantization error and secondary MLLM re-encoding. Our key observation is that high-dimensional vision features provide strong oracle guidance, yet lose much of that benefit when predicted from text. We therefore learn a compact channel bottleneck to trade minimal oracle fidelity for much stronger predictability. Within this space, teacher forcing trains on reference histories, whereas inference relies on sampled predictions. Perturbing training histories narrows this gap, but fixed reference targets may conflict with valid choices in the altered history. We therefore introduce History-Adaptive Supervision (HAS), which shifts the next-group target by the preceding group's feature residual, preserving the local reference increment. We further introduce Temporal Semantic Alignment (TSA) to couple sampling noise across groups and inject temporal positions into cross-attention, and post-train the predictor with rewards on synthesized videos. With a 5B synthesizer, Prax reaches 82.83 Semantic Score and 27.93 Overall Consistency on VBench. It also extends naturally to instruction-guided video editing, achieving 3.26 on OpenVE-Bench and remaining competitive with several larger unified models.",
+    "url": "http://arxiv.org/abs/2612.41068",
+    "pdf": "https://arxiv.org/pdf/2612.41068v1",
+    "keyword": "diffusion model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Ye Tian",
+      "Chao Tang",
+      "Qingyu Shi",
+      "Wanggui He",
+      "Mushui Liu",
+      "Aixi Zhang",
+      "Jason Li",
+      "Hao Jiang",
+      "Yunhai Tong"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Polarized Prior Guided Diffusion Model for Underwater Image Restoration",
+    "abstract": "Absorption and scattering in underwater environments severely degrade image quality, causing color distortion, diminished contrast, and detail attenuation. These challenges limit the generalisation of RGB-based underwater image enhancement (UIE) methods under complex underwater conditions. Polarization can suppress light scattering and provide distinctive features for the underwater scattering process. However, existing polarization-based UIE methods rely heavily on strong prior assumptions due to the lack of high-quality paired data, limiting their generalisation in complex scenarios. To bridge this gap, we construct the first pixel-aligned RGB-Polarization underwater paired dataset, encompassing diverse water conditions, turbidity levels, and scene compositions. Building upon this dataset, we propose PGDiff, a multimodal underwater image enhancement method that utilises linear polarization as a physical prior to restore image clarity, contrast, and color fidelity across diverse aquatic scenarios. Considering the differences between RGB and polarization modalities, we propose a novel mutual enhancement module to fully exploit polarization cues and boost feature representations across modalities via self- and cross-domain attention mechanisms. Furthermore, a Polarization-Guided Diffusion Module is designed to effectively integrate polarization information into the reverse diffusion process, significantly enhancing generative fidelity and structural recovery capabilities. Extensive experiments demonstrate that the proposed method surpasses state-of-the-art UIE techniques in both qualitative and quantitative evaluations. The code and dataset will be made publicly available upon acceptance.",
+    "url": "http://arxiv.org/abs/2612.40681",
+    "pdf": "https://arxiv.org/pdf/2612.40681v1",
+    "keyword": "diffusion model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Jiqing Zhang",
+      "Yudong Li",
+      "Guangyao Ju",
+      "Baocai Yin",
+      "Xianping Fu",
+      "Huibing Wang"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "abstract": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first frame, and a hand/object identity marker, enabling joint prediction of future RGB videos and aligned geometric states with built-in temporal correspondence. A lightweight post-processing stage further recovers structured interaction parameters, including rigid object motion and MANO hand parameters. Extensive experiments show that HOI-World improves contact consistency and reduces interpenetration over prior HOI motion generators. Starting from the same first frame, different prompts lead to different futures in both video and 3D.",
+    "url": "http://arxiv.org/abs/2612.40471",
+    "pdf": "https://arxiv.org/pdf/2612.40471v1",
+    "keyword": "diffusion model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Shaocong Dong",
+      "Lihe Ding",
+      "Feiyu Yao",
+      "Chenxiao Yang",
+      "Li Yi",
+      "Dan Xu"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps",
+    "abstract": "Pretrained diffusion models are powerful priors for inverse problems, but posterior sampling under nonlinear, and possibly non-differentiable, forward models remains challenging. We introduce diffusion waltz, an MCMC method that uses SDEdit-style noising-denoising as a proposal, corrected via Metropolis-Hastings to sample exactly from the posterior. We show that this sampling mechanism strictly generalizes preconditioned Crank-Nicolson (pCN) to learned prior settings, and, like pCN, can sample from the posterior without ever evaluating the prior density. To accelerate convergence of data misfit, we further introduce conditional noising, which injects observation information directly into the proposal while preserving exactness. Across a range of nonlinear inverse problems, with or without access to gradients, diffusion waltz matches or outperforms existing baselines in reconstruction accuracy and uncertainty calibration.",
+    "url": "http://arxiv.org/abs/2612.40150",
+    "pdf": "https://arxiv.org/pdf/2612.40150v1",
+    "keyword": "diffusion model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "So Takao",
+      "Gregory David Bellchambers",
+      "Daniel Owen-Lloyd",
+      "Luke Ye",
+      "Sanmitra Ghosh",
+      "Michalis Michaelides"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "VineFuse: Diffusion-Synthesized Leaves for Label-Efficient Disease Recognition in Grapevine Canopies",
+    "abstract": "Most grapevine disease recognition studies rely on close-up imagery and extensive manual annotation. This study presents VineFuse, a pipeline that recognizes foliar disease in whole-canopy images from fixed edge computing cameras using few annotated images. In 2024, eight cameras collected 1,500 images of muscadine grapevines at a research vineyard in Florida, and each canopy was divided into 640 by 640 px tiles. The tiles of 100 images were labeled background, diseased (angular leaf spot or black rot), or healthy, and the other 44,205 tiles were left unlabeled. Two diffusion models turned healthy leaves in the training tiles into diseased ones: a harmonization model matched a pasted diseased leaf from a public dataset to the lighting and color of the canopy, and an in-place translation model redrew a healthy leaf as diseased. A ConvNeXt V2-Tiny encoder was pretrained with self-supervision on the unlabeled tiles, and classifiers were trained on the real tiles of 5 to 62 annotated images, alone or with harmonized or translated tiles. On 500 test tiles from the 2026 season, classifiers trained on five annotated images reached a macro-F1 of 0.537 with real tiles alone, 0.786 with harmonized tiles, and 0.855 with translated tiles; with all 62 images, 0.689, 0.878, and 0.937. Classifiers trained on five annotated images with synthetic tiles outperformed those trained on all 62 without them. Exported to NCNN, a classifier trained with translated tiles processed an image on the camera's Raspberry Pi 5 in at most 195.7 s, within the 30-min capture interval.",
+    "url": "http://arxiv.org/abs/2612.40080",
+    "pdf": "https://arxiv.org/pdf/2612.40080v1",
+    "keyword": "diffusion model",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Chi-En Chiang",
+      "Wei-Zhen Liang",
+      "Jingqiu Chen",
+      "Xin Qiao",
+      "Violeta Tsolova",
+      "Haw Yen",
+      "Stephen Scott",
+      "Zonglin Yang",
+      "Fuchen Li"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+    "abstract": "Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based generation. In this work, we introduce BReSC (Balanced Remasking with Staleness Control), a training-free remasking sampler grounded in a principled Markov chain Monte Carlo (MCMC) viewpoint. We identify two fundamental biases in parallel remasking: drift bias caused by unbalanced transitions, and a staleness bias caused by simultaneously updating coupled tokens from stale contexts. BReSC addresses these biases through an entropy-balanced remasking policy satisfying coordinate-wise detailed balance, together with an online optimization routine that reduces a staleness proxy by suppressing high-interference parallel updates. We theoretically characterize both biases under idealized assumptions, guiding the design of our practical sampler. We benchmark BReSC on OpenWebText unconditional generation and downstream LLaDA tasks against existing baselines.",
+    "url": "http://arxiv.org/abs/2612.39913",
+    "pdf": "https://arxiv.org/pdf/2612.39913v1",
+    "keyword": "diffusion model",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Yuchen Lou",
+      "Xiaotian Wang",
+      "Minshuo Chen",
+      "Chang-Han Rhee"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models",
+    "abstract": "Designing microstructures with prescribed effective properties requires generative models that produce realistic structures on demand. Such generative models are usually trained on tens of thousands of microstructures labeled with their properties. For a new material system, however, the data for the new microstructure family is limited, i.e., a set of microstructures that share a characteristic morphology may be known only from a few tens of images. Large pretrained image generators, trained on vast collections of natural images, provide strong visual priors and can be adapted to new image classes from few examples. Such text-to-image diffusion models, however, are conditioned only on text: adapted to a microstructure family, they reproduce its appearance but provide no control over the properties of the generated structures. We extend such a model to property-targeted microstructure design by adapting it in two stages with low-rank adapters: property conditioning is learned once from labeled microstructures of other families, and the appearance of a new family is learned from twenty of its images. Generated candidates are evaluated with a fast FFT-based homogenization solver, and the best candidate is selected. For two-phase microstructures from the MICRO2D dataset, the generated structures reproduce the morphology of the new family and closely follow prescribed homogenized elastic properties, and the approach transfers to other families without changes. Separating property learning from appearance learning is essential for this result. The approach therefore enables property-targeted design for microstructure families for which only a few images are available.",
+    "url": "http://arxiv.org/abs/2612.39738",
+    "pdf": "https://arxiv.org/pdf/2612.39738v1",
+    "keyword": "diffusion model",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Kai Feng",
+      "Nikolaos N. Vlassis"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Least Squares for Robust Value Function Learning",
+    "abstract": "In this work, we study robust optimal action-value function estimation from offline observations on continuous state and action spaces. The unknown transition kernel prevents direct evaluation of the robust Bellman operator. We propose a framework that separates conditional transition modeling from robust value learning. A conditional diffusion model learns the nominal transition distribution, and samples from the fitted model are used to construct empirical robust Bellman operators for Kullback--Leibler (KL), total variation (TV), quadratic Wasserstein ($W_2$), and Pearson chi-squared ($χ^2$) ambiguity sets. We then estimate the corresponding robust optimal action-value functions by minimizing the empirical Bellman residual over a class of deep neural networks. Under the stated assumptions, we establish nonasymptotic error bounds without assuming Bellman completeness. With suitable sample sizes, we obtain expected Bellman residual risk bounds of order $\\widetilde O(n_v^{-\\frac{2α}{d_s+d_a+2α}})$ for KL, TV, and $W_2$ ambiguity, and $\\widetilde O(n_v^{-\\fracα{d_s+d_a+2α}})$ for $χ^2$ ambiguity. Under a concentrability condition, we obtain expected squared $L^2$ estimation error bounds of the same orders. Here, $n_x$ and $n_v$ are the sample sizes for transition modeling and value learning, respectively, $d_s$ and $d_a$ denote the state and action dimensions, and $α$ is the Hölder smoothness index. For the total offline sample size $\\widetilde n=n_x+n_v$, we obtain expected squared $L^2$ estimation error bounds of order $\\widetilde O(\\widetilde n^{-\\frac{2α}{2d_s+d_a+2α}})$ for KL, TV, and $W_2$ ambiguity, and $\\widetilde O(\\widetilde n^{-\\fracα{2d_s+d_a+2α}})$ for $χ^2$ ambiguity. We further establish an information-theoretic lower bound of order $\\widetilde n^{-\\frac{2α}{d_s+d_a+2α}}$ for robust value estimation.",
+    "url": "http://arxiv.org/abs/2612.39376",
+    "pdf": "https://arxiv.org/pdf/2612.39376v1",
+    "keyword": "diffusion model",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Hao Cheng",
+      "Lican Kang",
+      "Jerry Zhijian Yang",
+      "Chen Zhong"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "BevGAN: Generative Fisheye Cross-View Transformers",
+    "abstract": "Current parking assistance and monitoring systems synthesize Bird Eye View (BEV) images to improve drivers visibility. These BEV images are created using a popular perspective transform called Inverse Perspective Mapping (IPM), which projects pixels of surround-view images captured by onboard fisheye cameras onto a flat plane. However, IPM faces challenges in accurately representing objects with varying heights and seamlessly stitching together the projected surround-views due to its reliance on rigid geometric transformations. To address these limitations, we present BevGAN, a novel geometry-guided Conditional Generative Adversarial Networks (cGANs) model that combines multi-scale discriminators along with a transformers-based generator that leverages fisheye cameras calibration and attention-mechanisms to implicitly model geometrical transformations between the views. Experimental results demonstrate that BevGAN outperforms IPM and state-of-the-art cross-view image generation methods in terms of image fidelity and quality. Compared to IPM, we report an improvement of +6.2db on PSNR and +170% on MS-SSIM when evaluated on a synthetic dataset depicting both parking and driving scenarios. Furthermore, the generalization ability of BevGAN on real-world fisheye images is also demonstrated through zero-shot inference.",
+    "url": "http://arxiv.org/abs/2612.39462",
+    "pdf": "https://arxiv.org/pdf/2612.39462v1",
+    "keyword": "generative adversarial network",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Rania Benaissa",
+      "Antonyo Musabini",
+      "Rachid Benmokhtar",
+      "Manikandan Bakthavatchalam",
+      "Xavier Perrotton"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
+    "url": "http://arxiv.org/abs/2612.41455",
+    "pdf": "https://arxiv.org/pdf/2612.41455v1",
+    "keyword": "world model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Kiymet Akdemir",
+      "Yusuf Dalva",
+      "Pinar Yanardag"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Strongly Language-Centric Causal World Models",
+    "abstract": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
+    "url": "http://arxiv.org/abs/2612.41447",
+    "pdf": "https://arxiv.org/pdf/2612.41447v1",
+    "keyword": "world model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Shengqu Cai",
+      "Jiuhai Chen",
+      "Zhiyang Xu",
+      "Hansheng Chen",
+      "Boyang Deng",
+      "Ceyuan Yang",
+      "Zhengzhong Liu",
+      "Lvmin Zhang",
+      "Maneesh Agrawala",
+      "Leonidas Guibas",
+      "Gordon Wetzstein"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "abstract": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
+    "url": "http://arxiv.org/abs/2612.41421",
+    "pdf": "https://arxiv.org/pdf/2612.41421v1",
+    "keyword": "world model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Humzah Merchant",
+      "Bradford Levy",
+      "Randall Balestriero"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+    "abstract": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking 10,000 information cascades to a network of 22.1 million accounts. Joint fine-tuning outperforms single-scale training at all three scales. Under individual inference, our trained model, SocietyFold-4B, reduces mean absolute error (MAE) in next-generation share counts by 29.4% relative to the best zero-shot result among nine general-purpose LLMs. Across all 11 topics and five language groups, SocietyFold achieves lower prediction error than two efficient simulation baselines using the same model. By switching from individual to adaptive inference, we reduce MAE in final cascade size by 61% and token consumption by 93.4%.",
+    "url": "http://arxiv.org/abs/2612.41259",
+    "pdf": "https://arxiv.org/pdf/2612.41259v1",
+    "keyword": "world model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Yuqi Chen",
+      "Sixuan Li",
+      "Qinglin He",
+      "Xueai Li",
+      "Henry Hengyuan Zhao",
+      "Arden Sun",
+      "Sijie Hu",
+      "Zhan Lin",
+      "Yunfeng Cai",
+      "Bin Zhu",
+      "Zhiwu Chen",
+      "Ying Li"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+    "abstract": "Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to future observations. We introduce ForeGuard, a task-grounded framework for predictive multimodal safety. ForeGuard combines two complementary views of text, action-conditioned spatial queries, and goal-guided visual matching to assess prompt injection, task conflict, collision, and incorrect stopping. To anticipate the consequences of a proposed action, ForeGuard alternates between a world model that predicts observations and a copy of the agent's own policy that chooses subsequent actions. Current observations determine which actions may proceed. Predictive warnings let the agent reconsider its plan. Across four agents on UAV-ON, ForeGuard detects some hazards in advance, reduces mean collision and incorrect stopping rates under attack, and improves mean task success both with and without attacks.",
+    "url": "http://arxiv.org/abs/2612.41074",
+    "pdf": "https://arxiv.org/pdf/2612.41074v1",
+    "keyword": "world model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Bohao Liao",
+      "Boyu Deng",
+      "Qipeng Song",
+      "Jin Cao",
+      "Jieling Wang",
+      "Jingchao Wang"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+    "abstract": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift.\n  We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0).\n  On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
+    "url": "http://arxiv.org/abs/2612.41052",
+    "pdf": "https://arxiv.org/pdf/2612.41052v1",
+    "keyword": "world model",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Lngel Kyo"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+    "abstract": "Semantic IDs (SIDs) allow generative recommenders to share information across items. With only a few tokens per item, each token should capture information that the others miss. Residual quantization can assign multiple tokens to similar attributes, while separate codebooks at successive levels limit token reuse across positions. We propose LARS-NTB, a framework that separates token selection from token ordering. Our tokenizer, LARS, represents each item embedding as a sparse linear combination of vectors from a shared codebook. It jointly estimates their coefficients using the Lasso, which tends to select one of several highly correlated vectors. This can leave room for complementary attributes. Because all positions share one codebook, each token denotes the same vector wherever it appears. Reordering the selected vectors together with their coefficients preserves the reconstruction but changes which items share a prefix. We exploit this flexibility in Near-Tie Branch Balancing (NTB), which reorders tokens to reduce the concentration of frequent items under a few prefixes. Across three datasets, LARS-NTB improves NDCG@10 by 5.08% to 7.91% over the strongest external baselines in autoregressive recommendation and achieves the highest mean NDCG@10 on each dataset in parallel recommendation. On Beauty, later tokens capture additional attributes, and a category mapping learned at the first position transfers to later positions.",
+    "url": "http://arxiv.org/abs/2612.41137",
+    "pdf": "https://arxiv.org/pdf/2612.41137v1",
+    "keyword": "generative recommendation",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Fengshi Zhang",
+      "Cong Xu",
+      "Xiyan Ding",
+      "Wei Zhang"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
+    "abstract": "Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serving still remains challenging. Existing systems mainly follow two paradigms: full recomputation incurs excessive online NPU computation, while full KV caching reduces computation at the cost of a prohibitive cache footprint and expensive remote KV accesses. Moreover, KV cache optimizations from LLM serving rely on shared or similar content across requests and do not capture the heterogeneous structure of the GR history KV cache.\n  To enable efficient long-history GR serving, we present REFORGE, a system that jointly optimizes KV management and NPU configuration. Our key insight is to manage action-KV and item-KV differently: the small action space enables intra-user reuse, while the large item space calls for hybrid caching and recomputation. Based on this insight, REFORGE makes three contributions. First, it reuses highly similar action-KV within local history windows, reducing redundant storage and memory accesses while preserving recommendation quality. Second, it combines user-activity-aware KV placement with cost-guided selective item-KV recomputation, balancing remote KV access and NPU computation. Third, it introduces an area-normalized Cube/Vector cycle metric and searches area- and power-constrained NPU configurations that better match GR execution. Evaluations on real-world recommendation datasets show that REFORGE improves serving throughput by an average of $3.035\\times$ over full KV caching with negligible accuracy loss.",
+    "url": "http://arxiv.org/abs/2612.40988",
+    "pdf": "https://arxiv.org/pdf/2612.40988v1",
+    "keyword": "generative recommendation",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Ruiyang Chen",
+      "Pingyi Huo",
+      "Zhuoran Song",
+      "Yihan Lu",
+      "Xiaolong Lin",
+      "Haozhe Jiang",
+      "Baolong Cui",
+      "Tingkai Wang",
+      "Xiaoyao Liang",
+      "Yunfei Du",
+      "Haibing Guan"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+    "abstract": "Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data. Real-world data collection is costly, while existing synthetic data generation approaches often struggle to simultaneously achieve environment diversity, visual realism, scalability, and efficiency. We introduce SplatWorlds, a generative robot data engine built on 3D Gaussian Splatting (3DGS) world model that efficiently scales visual environment diversity. Our key insight is to decouple static visual environments from dynamic robot-object interactions. SplatWorlds automatically generates diverse and visually realistic 3DGS scenes, converts them into robot manipulation environments, collects physics-grounded interaction seeds once, and reuses them across multiple environments through low-cost offline environment recomposition. On a single H20 GPU, offline recomposition takes 3.2 seconds per sample, providing a $2{,}076.8\\times$ marginal speedup over the 2D world model Cosmos 3. Moreover, we construct SplatWorlds-1K with 1,116 3DGS manipulation environments for diverse robot data synthesis, and SplatWorlds-Benchmark for policy evaluation across four unseen environment sources. Across these environments, $π_{0.5}$ trained on SplatWorlds data achieves an average success rate of 82.7%, compared with 72.4% for the best RoboSplat setting. When combined with limited real-world data, SplatWorlds further improves the real-world success rate of $π_{0.5}$ from 72.2% to 91.1%. These results demonstrate efficient scaling of environment diversity and improved cross-environment generalization.",
+    "url": "http://arxiv.org/abs/2612.40948",
+    "pdf": "https://arxiv.org/pdf/2612.40948v1",
+    "keyword": "synthetic data generation",
+    "date": "2026-12-24",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Wenzhi He",
+      "Yang Li"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Design and Analysis of Nano Medical Foundation Models",
+    "abstract": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the proposed workflow advances the development of privacy-preserving, edge-deployable nano-scale medical foundation models.",
+    "url": "http://arxiv.org/abs/2612.39824",
+    "pdf": "https://arxiv.org/pdf/2612.39824v1",
+    "keyword": "synthetic data generation",
+    "date": "2026-12-23",
+    "fetched_date": "2026-12-26",
+    "authors": [
+      "Yen-Che Hsiao",
+      "Abhishek Dutta"
+    ],
+    "article_type": "research"
   }
 ]
