@@ -43988,5 +43988,35 @@
     "fetched_date": "2026-12-28",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "abstract": "",
+    "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+    "topic": "ml-engineering",
+    "date": "2026-12-28",
+    "fetched_date": "2026-12-29",
+    "feed_name": "Netflix Tech Blog",
+    "source": "industry"
+  },
+  {
+    "title": "Consumers hate AI ads. What if they can’t tell?",
+    "abstract": "A slate of fashion tech startups have fully adopted AI artistry, and they’ve shown that their images can fire on all cylinders.",
+    "url": "https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-29",
+    "fetched_date": "2026-12-29",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "2026 was the year junk food got less junky",
+    "abstract": "Better-for-you snacks and treats moved from niche retail to chains like Target and Walmart in 2026, as shoppers sought cleaner, lower-sugar options.",
+    "url": "https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-29",
+    "fetched_date": "2026-12-29",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
