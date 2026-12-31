@@ -44068,5 +44068,45 @@
     "fetched_date": "2026-12-30",
     "feed_name": "Modern Retail",
     "source": "industry"
+  },
+  {
+    "title": "Quoting Helen Toner",
+    "abstract": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "topic": "llm",
+    "date": "2026-12-30",
+    "fetched_date": "2026-12-31",
+    "feed_name": "Simon Willison",
+    "source": "industry"
+  },
+  {
+    "title": "500 Things I Learned About AI in 10 Years and 1,000 Articles",
+    "abstract": "A full overview of my life's work",
+    "url": "https://www.thealgorithmicbridge.com/p/500-things-i-learned-about-ai-in",
+    "topic": "llm",
+    "date": "2026-12-30",
+    "fetched_date": "2026-12-31",
+    "feed_name": "The Algorithmic Bridge",
+    "source": "industry"
+  },
+  {
+    "title": "How agentic commerce could shake out in 2027",
+    "abstract": "Companies are spending big to develop AI agents, but there's still a long way to go before mass consumer adoption. Here's what to expect in 2027.",
+    "url": "https://www.modernretail.co/technology/how-agentic-commerce-could-shake-out-in-2027/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-31",
+    "fetched_date": "2026-12-31",
+    "feed_name": "Modern Retail",
+    "source": "industry"
+  },
+  {
+    "title": "Retail executives’ industry wishlists for 2027: What needs to change?",
+    "abstract": "Ahead of 2027, Modern Retail asked seven retail founders and executives about the industry changes they'd like to see in the year ahead. Moving beyond viral algorithms, tired channel debates and transactional automation, these leaders hope to see a greater focus on deeper human connection, authenticity and consumer trust.",
+    "url": "https://www.modernretail.co/operations/retail-executives-industry-wishlists-for-2027-what-needs-to-change/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "topic": "industry-blog",
+    "date": "2026-12-31",
+    "fetched_date": "2026-12-31",
+    "feed_name": "Modern Retail",
+    "source": "industry"
   }
 ]
