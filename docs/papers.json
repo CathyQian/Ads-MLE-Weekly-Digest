@@ -455887,5 +455887,197 @@
       "Zang Li"
     ],
     "article_type": "research"
+  },
+  {
+    "title": "iQuantum2: An Integrated Toolkit with Multi-Architecture, Networking and Fault-Tolerance for Next-Generation Quantum Computing",
+    "abstract": "Quantum processing units (QPUs) of different architectures are offered as cloud services, quantum networks link them, error correction protects their workloads and quantum key distribution (QKD) secures links. Each existing simulator covers one part: iQuantum, a CloudSim-based toolkit for quantum clouds, describes every QPU by a few attributes and models neither networks nor failures, while network and error-correction simulators keep separate clocks. We have developed models for multi-architecture QPUs, quantum networking and fault tolerance and integrated them with iQuantum as iQuantum2, which now supports all of CloudSim~7 and its examples. Quantum tasks run on calibration-faithful digital twins of seven commercial QPUs, repeater networks, qubit-level communication and QKD links share the event clock with the cloud, and QPU failures, recovery and surface-code planning act on the same workloads. It also audits every accepted QKD key against what the eavesdropper learned. In three case studies and comparisons with seven tools and theory, iQuantum2 reproduces iQuantum, runs up to 95 times faster once two inherited quadratic list operations are made linear, and computes swapped fidelities exactly where SeQUeNCe errs by up to 0.245. The attribute model departs from the twins' hardware-time estimates by up to 6.7 times, a photon-number-splitting attack hides behind an accepted key, and checkpoints cut wasted QPU time from 2,604 to 0.72 s. Against GHZ states measured on four processors, the twins miss absolute fidelities by $-0.18$ to $+0.61$ and rank IQM Emerald below IBM Nighthawk, the reverse of the hardware, so their results are predictions of calibrated models.",
+    "url": "http://arxiv.org/abs/2612.49403",
+    "pdf": "https://arxiv.org/pdf/2612.49403v1",
+    "keyword": "attribution modeling",
+    "date": "2026-12-30",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Koustav Kumar Mondal",
+      "Rajkumar Buyya"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "From Brand Preference to Position Bias: How Marketing Claims Reshape LLM Product Recommendations",
+    "abstract": "A new brand starts winning recommendations after adding a marketing claim. Does it still win when the products switch places? We analyze 2,219 choices by three large language models. Each model chose between an established skincare brand (the incumbent) and a fictional challenger. With no added text, the incumbent won all 147 valid choices. When listed first, the challenger won a majority in 44 of 90 comparisons. In 19 of those 44, the incumbent regained the majority when the order was reversed. This happened in 13 of 20 cases with GPT-4o-mini, six of eight with Claude Sonnet and none of 16 with Gemini Flash. In a related public dataset covering four skincare tasks in English and Chinese, the challenger lost 24 of 46 first-position wins when listed second. Across 81 series in which a product attribute varied over five levels, the mean absolute gap in selection rates between positions was largest at the first improvement. For some models, a claim can weaken brand preference just enough for presentation order to decide the winner.",
+    "url": "http://arxiv.org/abs/2612.49494",
+    "pdf": "https://arxiv.org/pdf/2612.49494v1",
+    "keyword": "position bias",
+    "date": "2026-12-30",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Xi Chu (Trine University)"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Teaching LLMs to Know What They Don't Know Before They Try",
+    "abstract": "Large language models (LLMs) frequently produce confident yet incorrect answers, particularly after reinforcement learning (RL) post-training. Existing confidence calibration methods either require costly repeated sampling or couple confidence estimation with answer generation, limiting their practical applicability. In this paper, we propose Reinforcement Learning with Confidence Calibration (RLCC), a training framework that teaches LLMs to produce well-calibrated confidence scores alongside their reasoning. Our key insight is that LLMs can learn to assess their likelihood of solving a problem before generating any solution---mirroring the human ability to form an intuitive judgment upon first reading a question. We introduce a group-level L1 confidence reward and prove it is a proper scoring rule, guaranteeing that truthful confidence reporting is optimal. Through a systematic study of confidence placement---before versus after the answer---we show that before-answer confidence achieves calibration quality competitive with after-answer confidence while enabling more efficient inference in routing and cascading scenarios. Extensive experiments across two model families (1.5B--32B parameters) and six reasoning benchmarks demonstrate that RLCC simultaneously improves reasoning ability and calibration, reducing Expected Calibration Error by up to 65% relative to base models (51% relative to standard RL baselines).",
+    "url": "http://arxiv.org/abs/2612.50123",
+    "pdf": "https://arxiv.org/pdf/2612.50123v1",
+    "keyword": "expected calibration error",
+    "date": "2026-12-31",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Chuang Zhang",
+      "Yihao Wei",
+      "Zhiming Ma",
+      "Henan Wang",
+      "Junyi Liu"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "LaMR: Latent Memory for Long-Horizon Recommendation Agents",
+    "abstract": "Recommendation agents (RecAgents) built on large language models (LLMs) increasingly serve users over long horizons, where re-reading full histories becomes increasingly expensive. Prevailing text-memory RecAgents rewrite textual memories via extra LLM calls, incurring costly generation, blocking gradients, and losing collaborative signals. Continuous latent memories avoid decoding, yet RecAgents pose three obstacles: multimodal cold-start writing, fixed-capacity readout dilution, and long-horizon credit assignment without text targets. We propose LaMR, maintaining user memory as a fixed-size LLM-side hidden state written, updated, and read without text decoding. A semantic-collaborative codebook (SCC) maps warm and cold items into compact continuous tokens in a shared code space; recurrent memory update (RMU) compresses each item block into a request-independent state in one generation-free pass, keeping latency flat with near-lossless compression; anchored reading reuses SCC's code space for lightweight fine-grained lookup alongside instruction-aware LLM reasoning; and because updates are differentiable, chain-wise next-item prediction densely supervises intermediate states from observed interactions. Across three InstructRec benchmarks, LaMR consistently outperforms text-memory agents (up to 2.4x higher HitRate@1 at up to 1,247x lower steady-state serving cost), full-text LLMs, and fine-tuned raw-text readers with flat latency; ablations confirm each component.",
+    "url": "http://arxiv.org/abs/2612.50101",
+    "pdf": "https://arxiv.org/pdf/2612.50101v1",
+    "keyword": "next item prediction",
+    "date": "2026-12-31",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Chengliang Liu",
+      "Haohao Qu",
+      "Wenqi Fan",
+      "Qing Li"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces",
+    "abstract": "We study message passing algorithms for graphs embedded on surfaces. While existing topological deep learning methods view graphs as topological spaces, we make use of the topology of their embeddings. In applications such as drug design, our topological encoding captures crucial stereochemical information beyond connectivity without requiring the full 3D geometry. We incorporate the embedding into message passing using the cyclic order of neighbors at each node, devising three Weisfeiler-Leman (WL) algorithms. We analyze their expressivity and establish a full hierarchy among them. Within this hierarchy, we prove identification of embedded trees and of all embedded graphs, with optimal WL-dimension bounds. We evaluate graph neural networks based on our algorithms on topological property prediction tasks and chirality-sensitive molecular tasks. Our models outperform or approach the best existing models at a fraction of their training time.",
+    "url": "http://arxiv.org/abs/2612.49433",
+    "pdf": "https://arxiv.org/pdf/2612.49433v1",
+    "keyword": "graph neural network",
+    "date": "2026-12-30",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Francesco Flaviano De Santis",
+      "Sebastian Lüderssen",
+      "Patrick Indri",
+      "Nils Morten Kriege",
+      "Thomas Gärtner",
+      "Tamara Drucks"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "GNNs: Interpolation at depth",
+    "abstract": "A surprising discovery of deep learning is that models can generalize better when they are overparameterized beyond the interpolation threshold, where they perfectly fit their training data. Deep graph neural networks (GNNs), by contrast, often fail to interpolate, making it difficult to study this regime through depth. This failure is commonly attributed to oversmoothing or vanishing gradients, but their respective roles remain unclear. We use \\emph{interpolation} as a measure of trainability and systematically evaluate batch normalization and common oversmoothing mitigation strategies across three GNN architectures, seven datasets, and depths of up to 64 layers. We find that deep GNNs interpolate most consistently when batch normalization is combined with an identity path (residual or mirrored skips), whereas strategies that alter propagation or the graph do not enable interpolation at depth. Oversmoothing at initialization as measured by rank collapse is common for deep GNNs, but is usually undone early in training when gradients do not vanish. Once a configuration interpolates, additional depth generally does not improve test accuracy for the considered datasets. These results support viewing the difficulty of training deep GNNs as an optimization problem rather than as an unavoidable consequence of oversmoothing.",
+    "url": "http://arxiv.org/abs/2612.49365",
+    "pdf": "https://arxiv.org/pdf/2612.49365v1",
+    "keyword": "graph neural network",
+    "date": "2026-12-30",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Gabriel Ruge",
+      "Mikkel Romvig Grøngård",
+      "Martin Christoffersen",
+      "Morten Mørup"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching",
+    "abstract": "Image feature matching establishes reliable correspondences across views and underpins camera pose estimation, 3D reconstruction, and visual localization. Recent detector-free methods improve accuracy through attention-based interaction, but such designs suffer from substantial computational redundancy. Mamba offers a linear-complexity alternative, yet existing scanning strategies are mainly designed for single-image representation learning and lack explicit modeling of cross-image dependencies required for feature matching. To overcome these limitations, we propose CUPID, a novel detector-free Mamba matching framework that enhances cross-image interaction under a linear-complexity feature interaction paradigm. Specifically, Cubic Unfolding Scan constructs reference-centered cross-image scan paths to capture diverse pairwise dependencies, while the Prior-guided Interaction Mamba Module steers state propagation toward informative matching regions. We further introduce a training-only privileged context adaptation module that leverages frozen VGGT-$Ω$ to enhance pairwise interaction learning without additional inference cost. Extensive experiments on multiple benchmarks demonstrate that CUPID achieves superior performance among semi-dense methods, improving the pose estimation AUC@$5^\\circ/10^\\circ/20^\\circ$ on MegaDepth to 65.2/78.2/87.1, while maintaining a favorable accuracy-efficiency trade-off.",
+    "url": "http://arxiv.org/abs/2612.50547",
+    "pdf": "https://arxiv.org/pdf/2612.50547v1",
+    "keyword": "representation learning",
+    "date": "2026-12-31",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Leyang Wang",
+      "Kezhi Wang",
+      "Hao Zhao",
+      "Zonghai Chen",
+      "Qinglei Wang",
+      "Xingxing Zuo",
+      "Jikai Wang"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+    "abstract": "Cryo-electron microscopy (cryo-EM) density maps provide a common source of three-dimensional structural information for structure detection and automated model building, but most deep learning methods are developed for a specific downstream task or modeling workflow. How well representations learned from experimental density maps transfer across these tasks remains unclear. Here we present Cryomni, a cryo-EM foundation model that learns transferable representations of molecular structure directly from experimental density maps. Cryomni was pretrained using self-supervised 3D masked autoencoding on approximately 22,000 experimental cryo-EM maps with reported resolutions of 1-10 angstroms. The pretrained model captures local density patterns and their broader structural context, supporting a range of downstream tasks through task-specific fine-tuning. First, Cryomni improved the detection of atoms, amino acids, protein secondary structures and DNA/RNA density. Second, integrating Cryomni into established de novo modeling workflows improved the accuracy of protein backbone tracing and the precision of base assignments in DNA and RNA. Finally, Cryomni enabled more accurate placement of individual subunits during template-based assembly of protein complexes. Together, these findings demonstrate how self-supervised learning can harness the growing archive of experimental cryo-EM maps to advance automated structure determination across molecular scales.",
+    "url": "http://arxiv.org/abs/2612.49778",
+    "pdf": "https://arxiv.org/pdf/2612.49778v1",
+    "keyword": "representation learning",
+    "date": "2026-12-31",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Yi Yang",
+      "Yuanyuan Zhang",
+      "Peng Sun",
+      "Guojun Qi",
+      "Xiao Wang",
+      "Tianfan Fu"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Toward Personalized Software Engineering: Discovering Operational Programming Styles through Latent Geometry",
+    "abstract": "Developer-adaptive AI systems require explicit representations of programming behavior rather than isolated coding conventions. Existing notions of programming style primarily capture formatting rules and superficial stylistic attributes, providing limited support for behavioral personalization. We introduce the Operational Programming Style Representation (OPSR) framework, which constructs hierarchical behavioral representations from programming implementations through behavioral feature extraction, programming microstyle discovery, latent representation learning, operational style construction, and prototype-based representation. Using 3,200 accepted Python implementations from the APPS benchmark, OPSR discovers 53 recurring programming microstyles and organizes them into 14 operational programming styles through a continuous latent behavioral representation. The resulting representations exhibit interpretable structure, compositionality, prototype stability, and out-of-sample attribution within the learned representation. Our findings establish measurable properties of the learned operational representations, including compositional structure, prototype differentiation, and out-of-sample attribution consistency, supporting their investigation in future developer-adaptive systems.",
+    "url": "http://arxiv.org/abs/2612.49411",
+    "pdf": "https://arxiv.org/pdf/2612.49411v1",
+    "keyword": "representation learning",
+    "date": "2026-12-30",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Giuliano Lorenzoni",
+      "Ivens da Silva Portugal",
+      "Paulo Alencar",
+      "Donald Cowan"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+    "abstract": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by 60% and step time by 22% at $768 \\times 768$. For joint multi-modal adaptation, PAVE-MoE mitigates cross-modal interference by progressively shifting expert routing from modality identity to token content. Cross-modal anatomical correspondence emerges from within-modality SSL losses alone. Deep-layer CT routing profiles most closely match their MRI counterparts for 8 of 11 AMOS22 abdominal structures. Trained jointly on 65 datasets, one PAVE-MoE encoder surpasses four modality-specific PAVE encoders with 47.5% fewer parameters in total, and significantly outperforms the DINOv3 recipe on seven of eight benchmarks, including all six segmentation tasks. Our code is available at https://github.com/Yiming-M/PAVE",
+    "url": "http://arxiv.org/abs/2612.49350",
+    "pdf": "https://arxiv.org/pdf/2612.49350v1",
+    "keyword": "representation learning",
+    "date": "2026-12-30",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Yiming Ma",
+      "Vicky Goh",
+      "Sebastien Ourselin",
+      "Michela Antonelli"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+    "abstract": "In this work, we develop and study a novel instantiation of active inference in the context of neuromorphic computing; concretely, we propose the framework for what we call spiking active inference (Sp-AIF). Our computational formulation provides an important starting point for how to design an effective, more neurobiologically-plausible cognitive control system purely in the context of pulse-based transmission. Utilizing modern practical modeling tools from spiking neural networks and self-supervised learning, we demonstrate, using surrogate gradient-descent, how an active inference neuronal circuit can adapt from the ground-up, without model-transfer or distillation, i.e., it learns and conducts inference purely through spike trains while balancing the core dual objectives of epistemic foraging (an information gain-based form of intelligence exploration) and a prior preference (to provide an instrumental task-specific signal). Notably, we also develop our Sp-AIF framework to focus on self-supervised, encoder-only (joint-embedding) centric learning -- this means that our active inference circuit does not require learning a generative (decoder) model of raw sensory input and instead focuses on extracting high-level, parsimonious features that support (world) model-based reinforcement learning. We examine the efficacy of Sp-AIF on the Mujoco physics simulation platform, which includes varied robotic control tasks.",
+    "url": "http://arxiv.org/abs/2612.49355",
+    "pdf": "https://arxiv.org/pdf/2612.49355v1",
+    "keyword": "self-supervised learning",
+    "date": "2026-12-30",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Viet Dung Nguyen",
+      "Alexander Ororbia"
+    ],
+    "article_type": "research"
+  },
+  {
+    "title": "How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R",
+    "abstract": "Large self-supervised speech models learn general-purpose representations that, although never trained on spoofed audio, support strong audio deepfake detection. It remains unclear how much of this anti-spoofing capability can be distilled into substantially smaller models. We study this question through task-agnostic representational knowledge distillation from a frozen XLS-R 1B teacher into five controlled XLS-R-style students of 25M to 315M parameters, varying the amount of unique transfer speech from 50 to 978 h under a fixed teacher-supervision budget. Measured as the EER gap to the teacher under an identical frozen linear probe on five anti-spoofing benchmarks, student capacity dominates: the mean gap shrinks from 4.6 to 2.1 percentage points between 47M and 315M parameters under this budget, while twentyfold more unique speech changes it by at most 1.2 points. The residual gap is benchmark-dependent: the largest student comes within about half a point of the teacher on ASVspoof 2019 LA and matches it on In-the-Wild, but remains 3 to 6 points behind on ASVspoof 2021 DF and ASVspoof 5, the two benchmarks on which its representations of spoofed audio are least faithful to the teacher.",
+    "url": "http://arxiv.org/abs/2612.49651",
+    "pdf": "https://arxiv.org/pdf/2612.49651v1",
+    "keyword": "knowledge distillation",
+    "date": "2026-12-31",
+    "fetched_date": "2027-01-02",
+    "authors": [
+      "Jaskirat Sudan",
+      "Surya Subramani",
+      "Hafiz Malik"
+    ],
+    "article_type": "research"
   }
 ]
